@@ -1,62 +1,96 @@
 {
- "generado": "2026-12-01T14:52:21Z",
+ "generado": "2026-12-01T15:08:26Z",
  "sesion": "2026-12-01",
- "hora_ny": "09:52",
- "minuto_sesion": 22,
+ "hora_ny": "10:08",
+ "minuto_sesion": 38,
  "ventana": "abierta",
  "candidatas": [
   {
    "ticker": "CBRS",
    "veredicto": "PASA",
-   "precio": 122.13,
-   "cambio_pct": 22.67,
-   "rvol_real": 10.1,
-   "atr14": 12.03
+   "precio": 124.19,
+   "cambio_pct": 24.74,
+   "rvol_real": 8.43,
+   "atr14": 12.11
+  },
+  {
+   "ticker": "OMH",
+   "veredicto": "FASE0",
+   "precio": 5.81,
+   "cambio_pct": 35.75,
+   "rvol_real": 11.0,
+   "atr14": 6.1,
+   "fallas": [
+    "precio 5.81 bajo VWAP x0,997 (5.81)",
+    "pullback 41% > 35%"
+   ]
   },
   {
    "ticker": "BE",
    "veredicto": "PASA",
-   "precio": 225.88,
-   "cambio_pct": 17.39,
-   "rvol_real": 7.95,
+   "precio": 225.96,
+   "cambio_pct": 17.43,
+   "rvol_real": 6.61,
    "atr14": 22.67
   },
   {
-   "ticker": "AEHR",
-   "veredicto": "PASA",
-   "precio": 53.69,
-   "cambio_pct": 15.84,
-   "rvol_real": 3.11,
-   "atr14": 6.96
+   "ticker": "BNAI",
+   "veredicto": "FASE0",
+   "precio": 12.38,
+   "cambio_pct": 15.38,
+   "rvol_real": 8.02,
+   "atr14": 1.42,
+   "fallas": [
+    "pullback 43% > 35%"
+   ]
   }
  ],
  "cerca": [
   {
    "ticker": "HUT",
-   "precio": 63.3,
-   "cambio_pct": 12.33,
-   "rvol_real": 2.64,
+   "precio": 63.35,
+   "cambio_pct": 12.43,
+   "rvol_real": 2.48,
    "fallas": [
-    "sube +12.3% < 15%",
-    "RVOL real 2.6x < 3.0x: sin interes"
+    "sube +12.4% < 15%",
+    "RVOL real 2.5x < 3.0x: sin interes"
+   ]
+  },
+  {
+   "ticker": "CIFR",
+   "precio": 7.03,
+   "cambio_pct": 11.23,
+   "rvol_real": 1.93,
+   "fallas": [
+    "sube +11.2% < 15%",
+    "RVOL real 1.9x < 3.0x: sin interes"
+   ]
+  },
+  {
+   "ticker": "AEHR",
+   "precio": 53.24,
+   "cambio_pct": 14.88,
+   "rvol_real": 3.22,
+   "fallas": [
+    "sube +14.9% < 15%"
    ]
   },
   {
    "ticker": "INFQ",
-   "precio": 8.18,
-   "cambio_pct": 12.3,
-   "rvol_real": 5.46,
+   "precio": 8.11,
+   "cambio_pct": 11.4,
+   "rvol_real": 4.43,
    "fallas": [
-    "sube +12.3% < 15%"
+    "sube +11.4% < 15%"
    ]
   },
   {
-   "ticker": "VICR",
-   "precio": 156.54,
-   "cambio_pct": 13.15,
-   "rvol_real": 3.06,
+   "ticker": "SHAZ",
+   "precio": 24.56,
+   "cambio_pct": 13.59,
+   "rvol_real": 4.44,
    "fallas": [
-    "sube +13.2% < 15%"
+    "sube +13.6% < 15%"
    ]
   }
  ]
