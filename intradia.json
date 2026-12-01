@@ -1,100 +1,62 @@
 {
- "generado": "2026-11-30T15:08:37Z",
- "sesion": "2026-11-30",
- "hora_ny": "10:08",
- "minuto_sesion": 38,
+ "generado": "2026-12-01T14:52:21Z",
+ "sesion": "2026-12-01",
+ "hora_ny": "09:52",
+ "minuto_sesion": 22,
  "ventana": "abierta",
  "candidatas": [
   {
-   "ticker": "SMMT",
+   "ticker": "CBRS",
    "veredicto": "PASA",
-   "precio": 18.32,
-   "cambio_pct": 72.3,
-   "rvol_real": 19.44,
-   "atr14": 1.59
+   "precio": 122.13,
+   "cambio_pct": 22.67,
+   "rvol_real": 10.1,
+   "atr14": 12.03
   },
   {
-   "ticker": "AEHL",
+   "ticker": "BE",
    "veredicto": "PASA",
-   "precio": 23.35,
-   "cambio_pct": 81.01,
-   "rvol_real": 13.16,
-   "atr14": 2.94
+   "precio": 225.88,
+   "cambio_pct": 17.39,
+   "rvol_real": 7.95,
+   "atr14": 22.67
   },
   {
-   "ticker": "LIND",
-   "veredicto": "FASE0",
-   "precio": 40.35,
-   "cambio_pct": 24.19,
-   "rvol_real": 47.19,
-   "atr14": 2.25,
-   "fallas": [
-    "pullback 57% > 35%"
-   ]
-  },
-  {
-   "ticker": "CBIO",
+   "ticker": "AEHR",
    "veredicto": "PASA",
-   "precio": 18.09,
-   "cambio_pct": 38.61,
-   "rvol_real": 25.98,
-   "atr14": 1.49
-  },
-  {
-   "ticker": "RETO",
-   "veredicto": "PASA",
-   "precio": 9.06,
-   "cambio_pct": 65.33,
-   "rvol_real": 8.43,
-   "atr14": 2.38
+   "precio": 53.69,
+   "cambio_pct": 15.84,
+   "rvol_real": 3.11,
+   "atr14": 6.96
   }
  ],
  "cerca": [
   {
-   "ticker": "APUS",
-   "precio": 4.0,
-   "cambio_pct": 70.77,
-   "rvol_real": 20.4,
+   "ticker": "HUT",
+   "precio": 63.3,
+   "cambio_pct": 12.33,
+   "rvol_real": 2.64,
    "fallas": [
-    "precio/accion $4.00 < $5.00"
+    "sube +12.3% < 15%",
+    "RVOL real 2.6x < 3.0x: sin interes"
    ]
   },
   {
-   "ticker": "IREN",
-   "precio": 15.03,
-   "cambio_pct": 10.43,
-   "rvol_real": 3.43,
+   "ticker": "INFQ",
+   "precio": 8.18,
+   "cambio_pct": 12.3,
+   "rvol_real": 5.46,
    "fallas": [
-    "sube +10.4% < 15%"
+    "sube +12.3% < 15%"
    ]
   },
   {
-   "ticker": "BNAI",
-   "precio": 10.65,
-   "cambio_pct": 13.54,
-   "rvol_real": 10.18,
+   "ticker": "VICR",
+   "precio": 156.54,
+   "cambio_pct": 13.15,
+   "rvol_real": 3.06,
    "fallas": [
-    "sube +13.5% < 15%"
-   ]
-  },
-  {
-   "ticker": "LUNR",
-   "precio": 11.03,
-   "cambio_pct": 10.3,
-   "rvol_real": 2.82,
-   "fallas": [
-    "sube +10.3% < 15%",
-    "RVOL real 2.8x < 3.0x: sin interes"
-   ]
-  },
-  {
-   "ticker": "ANTO",
-   "precio": 18.05,
-   "cambio_pct": 14.82,
-   "rvol_real": 2.73,
-   "fallas": [
-    "sube +14.8% < 15%",
-    "RVOL real 2.7x < 3.0x: sin interes"
+    "sube +13.2% < 15%"
    ]
   }
  ]
