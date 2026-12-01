@@ -1,0 +1,95 @@
+{
+ "generado": "2026-12-01T15:30:25Z",
+ "sesion": "2026-12-01",
+ "hora_ny": "10:30",
+ "minuto_sesion": 60,
+ "ventana": "cerrada",
+ "operable": false,
+ "tipo": "radar",
+ "nota": "Registro fuera de la ventana de las 10:00. NO operable: se mide antes de usarlo.",
+ "candidatas": [
+  {
+   "ticker": "OMH",
+   "veredicto": "PASA",
+   "precio": 6.03,
+   "cambio_pct": 40.91,
+   "rvol_real": 13.16,
+   "atr14": 6.1
+  },
+  {
+   "ticker": "ABTC",
+   "veredicto": "PASA",
+   "precio": 5.75,
+   "cambio_pct": 42.68,
+   "rvol_real": 14.6,
+   "atr14": 0.65
+  },
+  {
+   "ticker": "CBRS",
+   "veredicto": "PASA",
+   "precio": 124.85,
+   "cambio_pct": 25.4,
+   "rvol_real": 6.99,
+   "atr14": 12.11
+  },
+  {
+   "ticker": "BE",
+   "veredicto": "PASA",
+   "precio": 223.1,
+   "cambio_pct": 15.94,
+   "rvol_real": 5.65,
+   "atr14": 22.67
+  }
+ ],
+ "cerca": [
+  {
+   "ticker": "HUT",
+   "precio": 63.72,
+   "cambio_pct": 13.08,
+   "rvol_real": 2.12,
+   "fallas": [
+    "sube +13.1% < 15%",
+    "RVOL real 2.1x < 3.0x: sin interes"
+   ]
+  },
+  {
+   "ticker": "CIFR",
+   "precio": 7.1,
+   "cambio_pct": 12.34,
+   "rvol_real": 1.93,
+   "fallas": [
+    "sube +12.3% < 15%",
+    "RVOL real 1.9x < 3.0x: sin interes"
+   ]
+  },
+  {
+   "ticker": "AEHR",
+   "precio": 52.4,
+   "cambio_pct": 13.05,
+   "rvol_real": 2.69,
+   "fallas": [
+    "sube +13.1% < 15%",
+    "RVOL real 2.7x < 3.0x: sin interes"
+   ]
+  },
+  {
+   "ticker": "BNAI",
+   "precio": 12.03,
+   "cambio_pct": 12.12,
+   "rvol_real": 6.46,
+   "fallas": [
+    "sube +12.1% < 15%"
+   ]
+  },
+  {
+   "ticker": "VICR",
+   "precio": 155.07,
+   "cambio_pct": 12.09,
+   "rvol_real": 2.57,
+   "fallas": [
+    "sube +12.1% < 15%",
+    "RVOL real 2.6x < 3.0x: sin interes"
+   ]
+  }
+ ]
+}
