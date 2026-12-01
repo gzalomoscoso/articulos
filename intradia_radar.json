@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-01T15:30:25Z",
+ "generado": "2026-12-01T17:00:13Z",
  "sesion": "2026-12-01",
- "hora_ny": "10:30",
- "minuto_sesion": 60,
+ "hora_ny": "12:00",
+ "minuto_sesion": 150,
  "ventana": "cerrada",
  "operable": false,
  "tipo": "radar",
@@ -11,84 +11,90 @@
   {
    "ticker": "OMH",
    "veredicto": "PASA",
-   "precio": 6.03,
-   "cambio_pct": 40.91,
-   "rvol_real": 13.16,
-   "atr14": 6.1
+   "precio": 9.19,
+   "cambio_pct": 114.72,
+   "rvol_real": 21.49,
+   "atr14": 6.32
   },
   {
    "ticker": "ABTC",
    "veredicto": "PASA",
-   "precio": 5.75,
-   "cambio_pct": 42.68,
-   "rvol_real": 14.6,
-   "atr14": 0.65
+   "precio": 5.97,
+   "cambio_pct": 48.26,
+   "rvol_real": 11.13,
+   "atr14": 0.66
   },
   {
    "ticker": "CBRS",
    "veredicto": "PASA",
-   "precio": 124.85,
-   "cambio_pct": 25.4,
-   "rvol_real": 6.99,
-   "atr14": 12.11
+   "precio": 124.56,
+   "cambio_pct": 25.12,
+   "rvol_real": 5.22,
+   "atr14": 12.25
   },
   {
    "ticker": "BE",
    "veredicto": "PASA",
-   "precio": 223.1,
-   "cambio_pct": 15.94,
-   "rvol_real": 5.65,
+   "precio": 224.81,
+   "cambio_pct": 16.84,
+   "rvol_real": 4.12,
    "atr14": 22.67
+  },
+  {
+   "ticker": "BNAI",
+   "veredicto": "PASA",
+   "precio": 14.26,
+   "cambio_pct": 32.85,
+   "rvol_real": 5.43,
+   "atr14": 1.46
   }
  ],
  "cerca": [
   {
-   "ticker": "HUT",
-   "precio": 63.72,
-   "cambio_pct": 13.08,
-   "rvol_real": 2.12,
+   "ticker": "SMMT",
+   "precio": 22.56,
+   "cambio_pct": 10.53,
+   "rvol_real": 4.73,
    "fallas": [
-    "sube +13.1% < 15%",
-    "RVOL real 2.1x < 3.0x: sin interes"
+    "sube +10.5% < 15%"
    ]
   },
   {
-   "ticker": "CIFR",
-   "precio": 7.1,
-   "cambio_pct": 12.34,
+   "ticker": "HUT",
+   "precio": 66.54,
+   "cambio_pct": 18.08,
    "rvol_real": 1.93,
    "fallas": [
-    "sube +12.3% < 15%",
     "RVOL real 1.9x < 3.0x: sin interes"
    ]
   },
   {
-   "ticker": "AEHR",
-   "precio": 52.4,
-   "cambio_pct": 13.05,
-   "rvol_real": 2.69,
+   "ticker": "CIFR",
+   "precio": 7.32,
+   "cambio_pct": 15.74,
+   "rvol_real": 2.04,
    "fallas": [
-    "sube +13.1% < 15%",
-    "RVOL real 2.7x < 3.0x: sin interes"
+    "RVOL real 2.0x < 3.0x: sin interes"
    ]
   },
   {
-   "ticker": "BNAI",
-   "precio": 12.03,
-   "cambio_pct": 12.12,
-   "rvol_real": 6.46,
+   "ticker": "IREN",
+   "precio": 16.48,
+   "cambio_pct": 10.68,
+   "rvol_real": 2.5,
    "fallas": [
-    "sube +12.1% < 15%"
+    "sube +10.7% < 15%",
+    "RVOL real 2.5x < 3.0x: sin interes"
    ]
   },
   {
-   "ticker": "VICR",
-   "precio": 155.07,
-   "cambio_pct": 12.09,
-   "rvol_real": 2.57,
+   "ticker": "NBIS",
+   "precio": 106.8,
+   "cambio_pct": 12.03,
+   "rvol_real": 2.02,
    "fallas": [
-    "sube +12.1% < 15%",
-    "RVOL real 2.6x < 3.0x: sin interes"
+    "sube +12.0% < 15%",
+    "RVOL real 2.0x < 3.0x: sin interes"
    ]
   }
  ]
