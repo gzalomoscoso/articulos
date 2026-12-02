@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-02T15:30:32Z",
+ "generado": "2026-12-02T17:00:13Z",
  "sesion": "2026-12-02",
- "hora_ny": "10:30",
- "minuto_sesion": 60,
+ "hora_ny": "12:00",
+ "minuto_sesion": 150,
  "ventana": "cerrada",
  "operable": false,
  "tipo": "radar",
@@ -11,48 +11,79 @@
   {
    "ticker": "JEM",
    "veredicto": "FASE0",
-   "precio": 23.53,
-   "cambio_pct": 67.71,
-   "rvol_real": 27.77,
-   "atr14": 2.32,
+   "precio": 21.05,
+   "cambio_pct": 50.0,
+   "rvol_real": 21.27,
+   "atr14": 2.39,
    "fallas": [
-    "pullback 37% > 35%"
+    "precio 20.82 bajo VWAP x0,997 (22.24)",
+    "pullback 69% > 35%"
    ]
   },
   {
    "ticker": "ARGX",
-   "veredicto": "PASA",
-   "precio": 1158.29,
-   "cambio_pct": 17.38,
-   "rvol_real": 5.71,
-   "atr14": 39.99
+   "veredicto": "FASE0",
+   "precio": 1153.22,
+   "cambio_pct": 16.87,
+   "rvol_real": 4.78,
+   "atr14": 40.49,
+   "fallas": [
+    "pullback 39% > 35%"
+   ]
   },
   {
    "ticker": "NWL",
    "veredicto": "PASA",
-   "precio": 6.82,
-   "cambio_pct": 16.3,
-   "rvol_real": 4.86,
-   "atr14": 0.32
+   "precio": 7.08,
+   "cambio_pct": 20.73,
+   "rvol_real": 6.0,
+   "atr14": 0.34
+  },
+  {
+   "ticker": "IRWD",
+   "veredicto": "PASA",
+   "precio": 6.32,
+   "cambio_pct": 16.82,
+   "rvol_real": 4.48,
+   "atr14": 0.3
   }
  ],
  "cerca": [
   {
    "ticker": "LFTO",
-   "precio": 26.59,
-   "cambio_pct": 10.93,
-   "rvol_real": 18.03,
+   "precio": 26.7,
+   "cambio_pct": 11.39,
+   "rvol_real": 12.61,
    "fallas": [
-    "sube +10.9% < 15%"
+    "sube +11.4% < 15%"
+   ]
+  },
+  {
+   "ticker": "SMMT",
+   "precio": 26.76,
+   "cambio_pct": 13.97,
+   "rvol_real": 4.06,
+   "fallas": [
+    "sube +14.0% < 15%"
+   ]
+  },
+  {
+   "ticker": "USAR",
+   "precio": 8.22,
+   "cambio_pct": 12.83,
+   "rvol_real": 2.64,
+   "fallas": [
+    "sube +12.8% < 15%",
+    "RVOL real 2.6x < 3.0x: sin interes"
    ]
   },
   {
    "ticker": "UMAC",
-   "precio": 12.47,
-   "cambio_pct": 13.54,
-   "rvol_real": 3.05,
+   "precio": 12.63,
+   "cambio_pct": 15.03,
+   "rvol_real": 2.55,
    "fallas": [
-    "sube +13.5% < 15%"
+    "RVOL real 2.5x < 3.0x: sin interes"
    ]
   }
  ]
