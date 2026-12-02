@@ -1,100 +1,58 @@
 {
- "generado": "2026-12-01T17:00:13Z",
- "sesion": "2026-12-01",
- "hora_ny": "12:00",
- "minuto_sesion": 150,
+ "generado": "2026-12-02T15:30:32Z",
+ "sesion": "2026-12-02",
+ "hora_ny": "10:30",
+ "minuto_sesion": 60,
  "ventana": "cerrada",
  "operable": false,
  "tipo": "radar",
  "nota": "Registro fuera de la ventana de las 10:00. NO operable: se mide antes de usarlo.",
  "candidatas": [
   {
-   "ticker": "OMH",
-   "veredicto": "PASA",
-   "precio": 9.19,
-   "cambio_pct": 114.72,
-   "rvol_real": 21.49,
-   "atr14": 6.32
+   "ticker": "JEM",
+   "veredicto": "FASE0",
+   "precio": 23.53,
+   "cambio_pct": 67.71,
+   "rvol_real": 27.77,
+   "atr14": 2.32,
+   "fallas": [
+    "pullback 37% > 35%"
+   ]
   },
   {
-   "ticker": "ABTC",
+   "ticker": "ARGX",
    "veredicto": "PASA",
-   "precio": 5.97,
-   "cambio_pct": 48.26,
-   "rvol_real": 11.13,
-   "atr14": 0.66
+   "precio": 1158.29,
+   "cambio_pct": 17.38,
+   "rvol_real": 5.71,
+   "atr14": 39.99
   },
   {
-   "ticker": "CBRS",
+   "ticker": "NWL",
    "veredicto": "PASA",
-   "precio": 124.56,
-   "cambio_pct": 25.12,
-   "rvol_real": 5.22,
-   "atr14": 12.25
-  },
-  {
-   "ticker": "BE",
-   "veredicto": "PASA",
-   "precio": 224.81,
-   "cambio_pct": 16.84,
-   "rvol_real": 4.12,
-   "atr14": 22.67
-  },
-  {
-   "ticker": "BNAI",
-   "veredicto": "PASA",
-   "precio": 14.26,
-   "cambio_pct": 32.85,
-   "rvol_real": 5.43,
-   "atr14": 1.46
+   "precio": 6.82,
+   "cambio_pct": 16.3,
+   "rvol_real": 4.86,
+   "atr14": 0.32
   }
  ],
  "cerca": [
   {
-   "ticker": "SMMT",
-   "precio": 22.56,
-   "cambio_pct": 10.53,
-   "rvol_real": 4.73,
+   "ticker": "LFTO",
+   "precio": 26.59,
+   "cambio_pct": 10.93,
+   "rvol_real": 18.03,
    "fallas": [
-    "sube +10.5% < 15%"
+    "sube +10.9% < 15%"
    ]
   },
   {
-   "ticker": "HUT",
-   "precio": 66.54,
-   "cambio_pct": 18.08,
-   "rvol_real": 1.93,
+   "ticker": "UMAC",
+   "precio": 12.47,
+   "cambio_pct": 13.54,
+   "rvol_real": 3.05,
    "fallas": [
-    "RVOL real 1.9x < 3.0x: sin interes"
-   ]
-  },
-  {
-   "ticker": "CIFR",
-   "precio": 7.32,
-   "cambio_pct": 15.74,
-   "rvol_real": 2.04,
-   "fallas": [
-    "RVOL real 2.0x < 3.0x: sin interes"
-   ]
-  },
-  {
-   "ticker": "IREN",
-   "precio": 16.48,
-   "cambio_pct": 10.68,
-   "rvol_real": 2.5,
-   "fallas": [
-    "sube +10.7% < 15%",
-    "RVOL real 2.5x < 3.0x: sin interes"
-   ]
-  },
-  {
-   "ticker": "NBIS",
-   "precio": 106.8,
-   "cambio_pct": 12.03,
-   "rvol_real": 2.02,
-   "fallas": [
-    "sube +12.0% < 15%",
-    "RVOL real 2.0x < 3.0x: sin interes"
+    "sube +13.5% < 15%"
    ]
   }
  ]
