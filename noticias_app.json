@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generado": "2026-12-04T02:44:17Z",
+ "generado": "2026-12-04T11:32:29Z",
  "para_sesion": "2026-12-04",
  "nota": "Información, no regla. Titulares y resumen en inglés (Finnhub). impacto: 5 positivo, 9 negativo, 0 neutro.",
  "tarjetas": [
@@ -65,22 +65,6 @@
    "resumen": "LONDON, December 03, 2026-- FORM 8.3",
    "fuente": "Yahoo",
    "url": "https://finnhub.io/api/news?id=b5750b9e99a8d701a65165a8312b02eba9e89c7db9650916d189fab82eba73c1",
-   "nota_ticker": 5,
-   "semaforo": "verde"
-  },
-  {
-   "id": "eaded47eff",
-   "ticker": "EQT",
-   "lista": "SP250",
-   "rank": 3,
-   "fecha": "2026-11-26",
-   "tipo": "general",
-   "impacto": 0,
-   "puntos": 0,
-   "titular": "Why Is EQT (EQT) Down 8.3% Since Last Earnings Report?",
-   "resumen": "EQT (EQT) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-   "fuente": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=9cb2138487f701f5f67cda1d9303865fa7c7e9175a1fddaf85547fe3a83afc2e",
    "nota_ticker": 5,
    "semaforo": "verde"
   }
