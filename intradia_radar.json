@@ -1,89 +1,75 @@
 {
- "generado": "2026-12-02T17:00:13Z",
- "sesion": "2026-12-02",
- "hora_ny": "12:00",
- "minuto_sesion": 150,
+ "generado": "2026-12-04T15:30:06Z",
+ "sesion": "2026-12-04",
+ "hora_ny": "10:30",
+ "minuto_sesion": 60,
  "ventana": "cerrada",
  "operable": false,
  "tipo": "radar",
  "nota": "Registro fuera de la ventana de las 10:00. NO operable: se mide antes de usarlo.",
  "candidatas": [
   {
-   "ticker": "JEM",
+   "ticker": "GOVX",
    "veredicto": "FASE0",
-   "precio": 21.05,
-   "cambio_pct": 50.0,
-   "rvol_real": 21.27,
-   "atr14": 2.39,
+   "precio": 12.3,
+   "cambio_pct": 127.36,
+   "rvol_real": 33.6,
+   "atr14": 1.15,
    "fallas": [
-    "precio 20.82 bajo VWAP x0,997 (22.24)",
-    "pullback 69% > 35%"
+    "extension 2.6 ATR > 2.0"
    ]
   },
   {
-   "ticker": "ARGX",
+   "ticker": "CHPT",
    "veredicto": "FASE0",
-   "precio": 1153.22,
-   "cambio_pct": 16.87,
-   "rvol_real": 4.78,
-   "atr14": 40.49,
+   "precio": 10.53,
+   "cambio_pct": 24.76,
+   "rvol_real": 25.32,
+   "atr14": 1.12,
    "fallas": [
-    "pullback 39% > 35%"
+    "precio 10.54 bajo VWAP x0,997 (11.81)",
+    "pullback 95% > 35%"
    ]
   },
   {
-   "ticker": "NWL",
-   "veredicto": "PASA",
-   "precio": 7.08,
-   "cambio_pct": 20.73,
-   "rvol_real": 6.0,
-   "atr14": 0.34
-  },
-  {
-   "ticker": "IRWD",
-   "veredicto": "PASA",
-   "precio": 6.32,
-   "cambio_pct": 16.82,
-   "rvol_real": 4.48,
-   "atr14": 0.3
+   "ticker": "DOCU",
+   "veredicto": "FASE0",
+   "precio": 89.9,
+   "cambio_pct": 17.18,
+   "rvol_real": 8.19,
+   "atr14": 4.27,
+   "fallas": [
+    "precio 89.90 bajo VWAP x0,997 (90.15)",
+    "pullback 48% > 35%"
+   ]
   }
  ],
  "cerca": [
   {
-   "ticker": "LFTO",
-   "precio": 26.7,
-   "cambio_pct": 11.39,
-   "rvol_real": 12.61,
+   "ticker": "S",
+   "precio": 29.94,
+   "cambio_pct": 12.64,
+   "rvol_real": 5.29,
    "fallas": [
-    "sube +11.4% < 15%"
+    "sube +12.6% < 15%"
    ]
   },
   {
-   "ticker": "SMMT",
-   "precio": 26.76,
-   "cambio_pct": 13.97,
-   "rvol_real": 4.06,
+   "ticker": "VSXY",
+   "precio": 76.56,
+   "cambio_pct": 10.53,
+   "rvol_real": 4.28,
    "fallas": [
-    "sube +14.0% < 15%"
+    "sube +10.5% < 15%"
    ]
   },
   {
-   "ticker": "USAR",
-   "precio": 8.22,
-   "cambio_pct": 12.83,
-   "rvol_real": 2.64,
+   "ticker": "ATRC",
+   "precio": 62.35,
+   "cambio_pct": 17.0,
+   "rvol_real": 1.9,
    "fallas": [
-    "sube +12.8% < 15%",
-    "RVOL real 2.6x < 3.0x: sin interes"
-   ]
-  },
-  {
-   "ticker": "UMAC",
-   "precio": 12.63,
-   "cambio_pct": 15.03,
-   "rvol_real": 2.55,
-   "fallas": [
-    "RVOL real 2.5x < 3.0x: sin interes"
+    "RVOL real 1.9x < 3.0x: sin interes"
    ]
   }
  ]
