@@ -1,50 +1,38 @@
 {
- "generado": "2026-12-04T14:52:08Z",
+ "generado": "2026-12-04T15:00:07Z",
  "sesion": "2026-12-04",
- "hora_ny": "09:52",
- "minuto_sesion": 22,
+ "hora_ny": "10:00",
+ "minuto_sesion": 30,
  "ventana": "abierta",
  "candidatas": [
   {
    "ticker": "CHPT",
    "veredicto": "FASE0",
-   "precio": 12.13,
-   "cambio_pct": 43.86,
-   "rvol_real": 32.54,
+   "precio": 11.66,
+   "cambio_pct": 38.69,
+   "rvol_real": 30.59,
    "atr14": 1.12,
    "fallas": [
-    "pullback 41% > 35%"
+    "precio 11.55 bajo VWAP x0,997 (12.06)",
+    "pullback 70% > 35%"
    ]
   },
   {
    "ticker": "DOCU",
    "veredicto": "PASA",
-   "precio": 93.03,
-   "cambio_pct": 21.26,
-   "rvol_real": 8.78,
+   "precio": 91.52,
+   "cambio_pct": 19.29,
+   "rvol_real": 8.53,
    "atr14": 4.27
   },
   {
    "ticker": "S",
-   "veredicto": "FASE0",
-   "precio": 30.77,
-   "cambio_pct": 15.76,
-   "rvol_real": 7.24,
-   "atr14": 1.73,
-   "fallas": [
-    "pullback 35% > 35%"
-   ]
+   "veredicto": "PASA",
+   "precio": 30.92,
+   "cambio_pct": 16.33,
+   "rvol_real": 6.66,
+   "atr14": 1.73
   }
  ],
- "cerca": [
-  {
-   "ticker": "VSXY",
-   "precio": 76.42,
-   "cambio_pct": 10.27,
-   "rvol_real": 5.94,
-   "fallas": [
-    "sube +10.3% < 15%"
-   ]
-  }
- ]
+ "cerca": []
 }
