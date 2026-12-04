@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-04T15:30:06Z",
+ "generado": "2026-12-04T17:00:12Z",
  "sesion": "2026-12-04",
- "hora_ny": "10:30",
- "minuto_sesion": 60,
+ "hora_ny": "12:00",
+ "minuto_sesion": 150,
  "ventana": "cerrada",
  "operable": false,
  "tipo": "radar",
@@ -10,66 +10,98 @@
  "candidatas": [
   {
    "ticker": "GOVX",
-   "veredicto": "FASE0",
-   "precio": 12.3,
-   "cambio_pct": 127.36,
-   "rvol_real": 33.6,
-   "atr14": 1.15,
-   "fallas": [
-    "extension 2.6 ATR > 2.0"
-   ]
+   "veredicto": "PASA",
+   "precio": 17.45,
+   "cambio_pct": 222.55,
+   "rvol_real": 123.77,
+   "atr14": 1.8
+  },
+  {
+   "ticker": "JAGX",
+   "veredicto": "PASA",
+   "precio": 9.17,
+   "cambio_pct": 72.81,
+   "rvol_real": 41.37,
+   "atr14": 8.81
   },
   {
    "ticker": "CHPT",
    "veredicto": "FASE0",
-   "precio": 10.53,
-   "cambio_pct": 24.76,
-   "rvol_real": 25.32,
+   "precio": 10.03,
+   "cambio_pct": 18.78,
+   "rvol_real": 17.15,
    "atr14": 1.12,
    "fallas": [
-    "precio 10.54 bajo VWAP x0,997 (11.81)",
-    "pullback 95% > 35%"
+    "precio 10.00 bajo VWAP x0,997 (11.16)",
+    "pullback 97% > 35%"
    ]
   },
   {
    "ticker": "DOCU",
    "veredicto": "FASE0",
-   "precio": 89.9,
-   "cambio_pct": 17.18,
-   "rvol_real": 8.19,
+   "precio": 88.85,
+   "cambio_pct": 15.81,
+   "rvol_real": 5.94,
    "atr14": 4.27,
    "fallas": [
-    "precio 89.90 bajo VWAP x0,997 (90.15)",
-    "pullback 48% > 35%"
+    "precio 88.90 bajo VWAP x0,997 (90.03)",
+    "pullback 62% > 35%"
    ]
+  },
+  {
+   "ticker": "S",
+   "veredicto": "PASA",
+   "precio": 31.03,
+   "cambio_pct": 16.74,
+   "rvol_real": 4.57,
+   "atr14": 1.73
   }
  ],
  "cerca": [
   {
-   "ticker": "S",
-   "precio": 29.94,
-   "cambio_pct": 12.64,
-   "rvol_real": 5.29,
-   "fallas": [
-    "sube +12.6% < 15%"
-   ]
-  },
-  {
    "ticker": "VSXY",
-   "precio": 76.56,
-   "cambio_pct": 10.53,
-   "rvol_real": 4.28,
+   "precio": 76.25,
+   "cambio_pct": 10.09,
+   "rvol_real": 3.11,
    "fallas": [
-    "sube +10.5% < 15%"
+    "sube +10.1% < 15%"
    ]
   },
   {
    "ticker": "ATRC",
-   "precio": 62.35,
-   "cambio_pct": 17.0,
-   "rvol_real": 1.9,
+   "precio": 64.93,
+   "cambio_pct": 21.84,
+   "rvol_real": 1.83,
    "fallas": [
-    "RVOL real 1.9x < 3.0x: sin interes"
+    "RVOL real 1.8x < 3.0x: sin interes"
+   ]
+  },
+  {
+   "ticker": "BNAI",
+   "precio": 12.96,
+   "cambio_pct": 25.1,
+   "rvol_real": 2.35,
+   "fallas": [
+    "RVOL real 2.3x < 3.0x: sin interes"
+   ]
+  },
+  {
+   "ticker": "PD",
+   "precio": 17.02,
+   "cambio_pct": 15.86,
+   "rvol_real": 2.13,
+   "fallas": [
+    "RVOL real 2.1x < 3.0x: sin interes"
+   ]
+  },
+  {
+   "ticker": "VOR",
+   "precio": 24.33,
+   "cambio_pct": 12.43,
+   "rvol_real": 2.38,
+   "fallas": [
+    "sube +12.4% < 15%",
+    "RVOL real 2.4x < 3.0x: sin interes"
    ]
   }
  ]
