@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-07T15:40:19Z",
+ "generado": "2026-12-07T17:14:29Z",
  "sesion": "2026-12-07",
- "hora_ny": "10:40",
- "minuto_sesion": 70,
+ "hora_ny": "12:14",
+ "minuto_sesion": 164,
  "ventana": "cerrada",
  "operable": false,
  "tipo": "radar",
@@ -11,51 +11,54 @@
   {
    "ticker": "MOD",
    "veredicto": "FASE0",
-   "precio": 194.73,
-   "cambio_pct": 36.57,
-   "rvol_real": 8.9,
+   "precio": 194.28,
+   "cambio_pct": 36.25,
+   "rvol_real": 7.49,
    "atr14": 14.45,
    "fallas": [
-    "precio 194.77 bajo VWAP x0,997 (197.64)",
-    "pullback 82% > 35%"
+    "precio 194.27 bajo VWAP x0,997 (196.11)",
+    "pullback 75% > 35%"
    ]
   },
   {
    "ticker": "VEEA",
    "veredicto": "PASA",
-   "precio": 9.19,
-   "cambio_pct": 63.67,
-   "rvol_real": 4.76,
-   "atr14": 0.98
+   "precio": 9.12,
+   "cambio_pct": 62.57,
+   "rvol_real": 3.85,
+   "atr14": 0.99
+  },
+  {
+   "ticker": "JLHL",
+   "veredicto": "FASE0",
+   "precio": 8.09,
+   "cambio_pct": 91.27,
+   "rvol_real": 159.42,
+   "atr14": 1.07,
+   "fallas": [
+    "precio 8.08 bajo VWAP x0,997 (8.42)",
+    "pullback 38% > 35%"
+   ]
   }
  ],
  "cerca": [
   {
    "ticker": "SILC",
-   "precio": 46.94,
-   "cambio_pct": 14.57,
-   "rvol_real": 9.7,
+   "precio": 46.3,
+   "cambio_pct": 13.01,
+   "rvol_real": 7.42,
    "fallas": [
-    "sube +14.6% < 15%"
+    "sube +13.0% < 15%"
    ]
   },
   {
    "ticker": "ANTD",
-   "precio": 7.07,
-   "cambio_pct": 11.51,
-   "rvol_real": 4.15,
+   "precio": 7.27,
+   "cambio_pct": 14.65,
+   "rvol_real": 2.79,
    "fallas": [
-    "sube +11.5% < 15%"
-   ]
-  },
-  {
-   "ticker": "SM",
-   "precio": 32.7,
-   "cambio_pct": 10.47,
-   "rvol_real": 2.73,
-   "fallas": [
-    "sube +10.5% < 15%",
-    "RVOL real 2.7x < 3.0x: sin interes"
+    "sube +14.7% < 15%",
+    "RVOL real 2.8x < 3.0x: sin interes"
    ]
   }
  ]
