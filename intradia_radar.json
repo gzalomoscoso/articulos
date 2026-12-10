@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-10T15:30:07Z",
+ "generado": "2026-12-10T17:00:07Z",
  "sesion": "2026-12-10",
- "hora_ny": "10:30",
- "minuto_sesion": 60,
+ "hora_ny": "12:00",
+ "minuto_sesion": 150,
  "ventana": "cerrada",
  "operable": false,
  "tipo": "radar",
@@ -10,31 +10,53 @@
  "candidatas": [
   {
    "ticker": "VNDA",
-   "veredicto": "PASA",
-   "precio": 5.93,
-   "cambio_pct": 38.85,
-   "rvol_real": 55.37,
-   "atr14": 0.38
-  },
-  {
-   "ticker": "FEIM",
    "veredicto": "FASE0",
-   "precio": 77.07,
-   "cambio_pct": 26.88,
-   "rvol_real": 7.62,
-   "atr14": 5.5,
+   "precio": 5.74,
+   "cambio_pct": 34.43,
+   "rvol_real": 41.18,
+   "atr14": 0.38,
    "fallas": [
-    "precio 77.07 bajo VWAP x0,997 (77.67)",
+    "precio 5.75 bajo VWAP x0,997 (5.87)",
     "pullback 57% > 35%"
    ]
   },
   {
-   "ticker": "XHG",
+   "ticker": "FEIM",
    "veredicto": "PASA",
-   "precio": 9.31,
-   "cambio_pct": 17.55,
-   "rvol_real": 6.45,
-   "atr14": 0.82
+   "precio": 79.92,
+   "cambio_pct": 31.58,
+   "rvol_real": 6.17,
+   "atr14": 5.5
+  },
+  {
+   "ticker": "BIOA",
+   "veredicto": "FASE0",
+   "precio": 6.83,
+   "cambio_pct": 27.6,
+   "rvol_real": 9.51,
+   "atr14": 0.58,
+   "fallas": [
+    "precio 6.83 bajo VWAP x0,997 (6.93)"
+   ]
+  },
+  {
+   "ticker": "MATW",
+   "veredicto": "FASE0",
+   "precio": 20.3,
+   "cambio_pct": 20.33,
+   "rvol_real": 3.32,
+   "atr14": 0.99,
+   "fallas": [
+    "pullback 39% > 35%"
+   ]
+  },
+  {
+   "ticker": "GLUE",
+   "veredicto": "PASA",
+   "precio": 11.24,
+   "cambio_pct": 16.41,
+   "rvol_real": 4.2,
+   "atr14": 0.81
   }
  ],
  "cerca": []
