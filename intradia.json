@@ -1,42 +1,30 @@
 {
- "generado": "2026-12-07T14:55:16Z",
- "sesion": "2026-12-07",
- "hora_ny": "09:55",
- "minuto_sesion": 25,
+ "generado": "2026-12-10T14:52:06Z",
+ "sesion": "2026-12-10",
+ "hora_ny": "09:52",
+ "minuto_sesion": 22,
  "ventana": "abierta",
  "candidatas": [
   {
-   "ticker": "MOD",
+   "ticker": "VNDA",
    "veredicto": "FASE0",
-   "precio": 195.21,
-   "cambio_pct": 36.9,
-   "rvol_real": 12.32,
-   "atr14": 14.45,
+   "precio": 5.67,
+   "cambio_pct": 32.67,
+   "rvol_real": 94.2,
+   "atr14": 0.38,
    "fallas": [
-    "precio 195.62 bajo VWAP x0,997 (198.40)",
-    "pullback 78% > 35%"
-   ]
-  }
- ],
- "cerca": [
-  {
-   "ticker": "SHOP",
-   "precio": 155.9,
-   "cambio_pct": 10.04,
-   "rvol_real": 2.66,
-   "fallas": [
-    "sube +10.0% < 15%",
-    "RVOL real 2.7x < 3.0x: sin interes"
+    "precio 5.68 bajo VWAP x0,997 (5.94)",
+    "pullback 83% > 35%"
    ]
   },
   {
-   "ticker": "ANTD",
-   "precio": 7.08,
-   "cambio_pct": 11.67,
-   "rvol_real": 5.84,
-   "fallas": [
-    "sube +11.7% < 15%"
-   ]
+   "ticker": "FEIM",
+   "veredicto": "PASA",
+   "precio": 80.0,
+   "cambio_pct": 31.71,
+   "rvol_real": 9.0,
+   "atr14": 5.42
   }
- ]
+ ],
+ "cerca": []
 }
