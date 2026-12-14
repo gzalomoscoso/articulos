@@ -1,63 +1,69 @@
 {
- "generado": "2026-12-10T17:00:07Z",
- "sesion": "2026-12-10",
- "hora_ny": "12:00",
- "minuto_sesion": 150,
+ "generado": "2026-12-14T15:38:18Z",
+ "sesion": "2026-12-14",
+ "hora_ny": "10:38",
+ "minuto_sesion": 68,
  "ventana": "cerrada",
  "operable": false,
  "tipo": "radar",
  "nota": "Registro fuera de la ventana de las 10:00. NO operable: se mide antes de usarlo.",
  "candidatas": [
   {
-   "ticker": "VNDA",
-   "veredicto": "FASE0",
-   "precio": 5.74,
-   "cambio_pct": 34.43,
-   "rvol_real": 41.18,
-   "atr14": 0.38,
-   "fallas": [
-    "precio 5.75 bajo VWAP x0,997 (5.87)",
-    "pullback 57% > 35%"
-   ]
-  },
-  {
-   "ticker": "FEIM",
+   "ticker": "ORKA",
    "veredicto": "PASA",
-   "precio": 79.92,
-   "cambio_pct": 31.58,
-   "rvol_real": 6.17,
-   "atr14": 5.5
+   "precio": 114.54,
+   "cambio_pct": 21.76,
+   "rvol_real": 8.33,
+   "atr14": 6.75
   },
   {
-   "ticker": "BIOA",
-   "veredicto": "FASE0",
-   "precio": 6.83,
-   "cambio_pct": 27.6,
-   "rvol_real": 9.51,
-   "atr14": 0.58,
-   "fallas": [
-    "precio 6.83 bajo VWAP x0,997 (6.93)"
-   ]
-  },
-  {
-   "ticker": "MATW",
-   "veredicto": "FASE0",
-   "precio": 20.3,
-   "cambio_pct": 20.33,
-   "rvol_real": 3.32,
-   "atr14": 0.99,
-   "fallas": [
-    "pullback 39% > 35%"
-   ]
-  },
-  {
-   "ticker": "GLUE",
+   "ticker": "PRM",
    "veredicto": "PASA",
-   "precio": 11.24,
-   "cambio_pct": 16.41,
-   "rvol_real": 4.2,
-   "atr14": 0.81
+   "precio": 32.51,
+   "cambio_pct": 15.05,
+   "rvol_real": 6.71,
+   "atr14": 1.71
   }
  ],
- "cerca": []
+ "cerca": [
+  {
+   "ticker": "DDOG",
+   "precio": 182.35,
+   "cambio_pct": 10.28,
+   "rvol_real": 2.01,
+   "fallas": [
+    "sube +10.3% < 15%",
+    "RVOL real 2.0x < 3.0x: sin interes"
+   ]
+  },
+  {
+   "ticker": "KODK",
+   "precio": 9.32,
+   "cambio_pct": 13.3,
+   "rvol_real": 14.13,
+   "fallas": [
+    "sube +13.3% < 15%"
+   ]
+  },
+  {
+   "ticker": "SKYD",
+   "precio": 7.89,
+   "cambio_pct": 11.76,
+   "rvol_real": 1.82,
+   "fallas": [
+    "sube +11.8% < 15%",
+    "RVOL real 1.8x < 3.0x: sin interes"
+   ]
+  },
+  {
+   "ticker": "XE",
+   "precio": 8.72,
+   "cambio_pct": 12.21,
+   "rvol_real": 2.1,
+   "fallas": [
+    "sube +12.2% < 15%",
+    "RVOL real 2.1x < 3.0x: sin interes"
+   ]
+  }
+ ]
 }
