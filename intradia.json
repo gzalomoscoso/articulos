@@ -1,18 +1,37 @@
 {
- "generado": "2026-12-15T14:52:25Z",
+ "generado": "2026-12-15T15:08:41Z",
  "sesion": "2026-12-15",
- "hora_ny": "09:52",
- "minuto_sesion": 22,
+ "hora_ny": "10:08",
+ "minuto_sesion": 38,
  "ventana": "abierta",
  "candidatas": [
   {
    "ticker": "RLAY",
    "veredicto": "PASA",
-   "precio": 22.77,
-   "cambio_pct": 16.32,
-   "rvol_real": 5.39,
-   "atr14": 1.24
+   "precio": 22.61,
+   "cambio_pct": 15.5,
+   "rvol_real": 5.14,
+   "atr14": 1.25
   }
  ],
- "cerca": []
+ "cerca": [
+  {
+   "ticker": "KOD",
+   "precio": 131.21,
+   "cambio_pct": 10.22,
+   "rvol_real": 4.11,
+   "fallas": [
+    "sube +10.2% < 15%"
+   ]
+  },
+  {
+   "ticker": "MANE",
+   "precio": 145.63,
+   "cambio_pct": 13.11,
+   "rvol_real": 3.24,
+   "fallas": [
+    "sube +13.1% < 15%"
+   ]
+  }
+ ]
 }
