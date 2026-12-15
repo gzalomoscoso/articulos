@@ -1,28 +1,18 @@
 {
- "generado": "2026-12-14T14:55:13Z",
- "sesion": "2026-12-14",
- "hora_ny": "09:55",
- "minuto_sesion": 25,
+ "generado": "2026-12-15T14:52:25Z",
+ "sesion": "2026-12-15",
+ "hora_ny": "09:52",
+ "minuto_sesion": 22,
  "ventana": "abierta",
  "candidatas": [
   {
-   "ticker": "ORKA",
+   "ticker": "RLAY",
    "veredicto": "PASA",
-   "precio": 116.1,
-   "cambio_pct": 23.42,
-   "rvol_real": 11.41,
-   "atr14": 6.75
+   "precio": 22.77,
+   "cambio_pct": 16.32,
+   "rvol_real": 5.39,
+   "atr14": 1.24
   }
  ],
- "cerca": [
-  {
-   "ticker": "PRM",
-   "precio": 31.79,
-   "cambio_pct": 12.53,
-   "rvol_real": 4.79,
-   "fallas": [
-    "sube +12.5% < 15%"
-   ]
-  }
- ]
+ "cerca": []
 }
