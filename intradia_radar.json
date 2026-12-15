@@ -1,66 +1,69 @@
 {
- "generado": "2026-12-14T17:15:21Z",
- "sesion": "2026-12-14",
- "hora_ny": "12:15",
- "minuto_sesion": 165,
+ "generado": "2026-12-15T17:08:57Z",
+ "sesion": "2026-12-15",
+ "hora_ny": "12:08",
+ "minuto_sesion": 158,
  "ventana": "cerrada",
  "operable": false,
  "tipo": "radar",
  "nota": "Registro fuera de la ventana de las 10:00. NO operable: se mide antes de usarlo.",
  "candidatas": [
   {
-   "ticker": "ORKA",
-   "veredicto": "FASE0",
-   "precio": 110.91,
-   "cambio_pct": 17.9,
-   "rvol_real": 7.3,
-   "atr14": 6.75,
-   "fallas": [
-    "precio 110.91 bajo VWAP x0,997 (112.40)",
-    "pullback 52% > 35%"
-   ]
-  },
-  {
-   "ticker": "IQMX",
-   "veredicto": "FASE0",
-   "precio": 10.96,
-   "cambio_pct": 17.09,
-   "rvol_real": 16.17,
-   "atr14": 0.83,
-   "fallas": [
-    "precio 10.93 bajo VWAP x0,997 (10.94)",
-    "pullback 37% > 35%"
-   ]
-  },
-  {
-   "ticker": "PSQL",
-   "veredicto": "FASE0",
-   "precio": 5.95,
-   "cambio_pct": 23.6,
-   "rvol_real": 11.16,
-   "atr14": 0.6,
-   "fallas": [
-    "pullback 50% > 35%"
-   ]
+   "ticker": "PLAY",
+   "veredicto": "PASA",
+   "precio": 6.27,
+   "cambio_pct": 22.94,
+   "rvol_real": 6.42,
+   "atr14": 0.64
   }
  ],
  "cerca": [
   {
-   "ticker": "PRM",
-   "precio": 32.47,
-   "cambio_pct": 14.94,
-   "rvol_real": 8.19,
+   "ticker": "ORCL",
+   "precio": 108.87,
+   "cambio_pct": 10.42,
+   "rvol_real": 4.11,
    "fallas": [
-    "sube +14.9% < 15%"
+    "sube +10.4% < 15%"
    ]
   },
   {
-   "ticker": "DMRA",
-   "precio": 30.48,
-   "cambio_pct": 17.07,
-   "rvol_real": 2.76,
+   "ticker": "RLAY",
+   "precio": 22.44,
+   "cambio_pct": 14.61,
+   "rvol_real": 4.81,
    "fallas": [
-    "RVOL real 2.8x < 3.0x: sin interes"
+    "sube +14.6% < 15%"
+   ]
+  },
+  {
+   "ticker": "QNT",
+   "precio": 57.02,
+   "cambio_pct": 12.28,
+   "rvol_real": 2.16,
+   "fallas": [
+    "sube +12.3% < 15%",
+    "RVOL real 2.2x < 3.0x: sin interes"
+   ]
+  },
+  {
+   "ticker": "ABVX",
+   "precio": 79.49,
+   "cambio_pct": 11.53,
+   "rvol_real": 2.57,
+   "fallas": [
+    "sube +11.5% < 15%",
+    "RVOL real 2.6x < 3.0x: sin interes"
+   ]
+  },
+  {
+   "ticker": "MANE",
+   "precio": 145.97,
+   "cambio_pct": 13.37,
+   "rvol_real": 2.65,
+   "fallas": [
+    "sube +13.4% < 15%",
+    "RVOL real 2.6x < 3.0x: sin interes"
    ]
   }
  ]
