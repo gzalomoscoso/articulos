@@ -1,36 +1,59 @@
 {
- "generado": "2026-12-15T15:08:41Z",
- "sesion": "2026-12-15",
- "hora_ny": "10:08",
- "minuto_sesion": 38,
+ "generado": "2026-12-16T14:52:07Z",
+ "sesion": "2026-12-16",
+ "hora_ny": "09:52",
+ "minuto_sesion": 22,
  "ventana": "abierta",
  "candidatas": [
   {
-   "ticker": "RLAY",
+   "ticker": "XENE",
+   "veredicto": "FASE0",
+   "precio": 53.46,
+   "cambio_pct": 26.29,
+   "rvol_real": 13.49,
+   "atr14": 2.25,
+   "fallas": [
+    "precio 53.46 bajo VWAP x0,997 (53.70)",
+    "pullback 59% > 35%"
+   ]
+  },
+  {
+   "ticker": "ALKS",
+   "veredicto": "FASE0",
+   "precio": 62.84,
+   "cambio_pct": 17.69,
+   "rvol_real": 7.89,
+   "atr14": 2.64,
+   "fallas": [
+    "pullback 44% > 35%"
+   ]
+  },
+  {
+   "ticker": "FRVO",
    "veredicto": "PASA",
-   "precio": 22.61,
-   "cambio_pct": 15.5,
-   "rvol_real": 5.14,
-   "atr14": 1.25
+   "precio": 15.81,
+   "cambio_pct": 17.11,
+   "rvol_real": 3.65,
+   "atr14": 1.26
   }
  ],
  "cerca": [
   {
-   "ticker": "KOD",
-   "precio": 131.21,
-   "cambio_pct": 10.22,
-   "rvol_real": 4.11,
+   "ticker": "JBL",
+   "precio": 271.12,
+   "cambio_pct": 14.11,
+   "rvol_real": 8.56,
    "fallas": [
-    "sube +10.2% < 15%"
+    "sube +14.1% < 15%"
    ]
   },
   {
-   "ticker": "MANE",
-   "precio": 145.63,
-   "cambio_pct": 13.11,
-   "rvol_real": 3.24,
+   "ticker": "EXK",
+   "precio": 7.57,
+   "cambio_pct": 12.91,
+   "rvol_real": 14.37,
    "fallas": [
-    "sube +13.1% < 15%"
+    "sube +12.9% < 15%"
    ]
   }
  ]
