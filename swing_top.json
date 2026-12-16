@@ -56,8 +56,8 @@
    "alerta_en": "Reported Dec 10",
    "bloquea_compra": false,
    "vender_antes": null,
-   "motivo": "Ya reporto el 10-dic: sin resultados en las 12 sesiones de la operacion. Nota de noticias 7/10.",
-   "motivo_en": "Reported on Dec 10: no earnings within the 12 sessions of the trade. News score 7/10."
+   "motivo": "Ya reporto el 10-dic: sin resultados en las 12 sesiones de la operacion. Nota de noticias 6/10.",
+   "motivo_en": "Reported on Dec 10: no earnings within the 12 sessions of the trade. News score 6/10."
   },
   {
    "ticker": "ANET",
@@ -495,7 +495,7 @@
  },
  "semaforo_fuente": {
   "noticias_para_sesion": "2026-12-16",
-  "generado": "2026-12-16T02:14:23Z",
+  "generado": "2026-12-16T11:34:27Z",
   "misma_sesion": true
  }
 }
