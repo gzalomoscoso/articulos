@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generado": "2026-12-16T02:14:23Z",
+ "generado": "2026-12-16T11:34:27Z",
  "para_sesion": "2026-12-16",
  "nota": "Información, no regla. Titulares y resumen en inglés (Finnhub). impacto: 5 positivo, 9 negativo, 0 neutro.",
  "tarjetas": [
@@ -33,23 +33,7 @@
    "resumen": null,
    "fuente": null,
    "url": "https://finnhub.io/api/news?id=4a6ce408f555660d4344608658e202736366375883ab6ea405c7a4764b0ad3ce",
-   "nota_ticker": 7,
-   "semaforo": "verde"
-  },
-  {
-   "id": "1dc4d5cc7d",
-   "ticker": "CIEN",
-   "lista": "SP250",
-   "rank": 1,
-   "fecha": "2026-12-08",
-   "tipo": "mejora",
-   "impacto": 5,
-   "puntos": 1,
-   "titular": "Ciena (CIEN) Upgraded to Buy: Here's Why",
-   "resumen": null,
-   "fuente": null,
-   "url": "https://finnhub.io/api/news?id=c805f9734dffd2264bef1052bf78b4610e491be7efd9940960853c7e64f62c15",
-   "nota_ticker": 7,
+   "nota_ticker": 6,
    "semaforo": "verde"
   },
   {
@@ -113,7 +97,7 @@
    "resumen": null,
    "fuente": "SeekingAlpha",
    "url": "https://finnhub.io/api/news?id=30890779ceffc338b80bf50d0dd8f61fcfd620cefc5884005e6710c1dee20d4f",
-   "nota_ticker": 7,
+   "nota_ticker": 6,
    "semaforo": "verde"
   },
   {
@@ -129,7 +113,23 @@
    "resumen": "Ciena (CIEN) has more orders than it can fill right now, but the parts it needs are getting more expensive. If the company can't make up for those costs, you could own a business that sells far more equipment without the profit growth its share price appears to assume. That isn't settled yet.",
    "fuente": "Yahoo",
    "url": "https://finnhub.io/api/news?id=7d44642e0a8c6df23e1ff21577f1ee5fe1d4dfc5222acae9394b5ca3125ba28d",
-   "nota_ticker": 7,
+   "nota_ticker": 6,
+   "semaforo": "verde"
+  },
+  {
+   "id": "b157b52c09",
+   "ticker": "ANET",
+   "lista": "SWINGUP",
+   "rank": 2,
+   "fecha": "2026-12-16",
+   "tipo": "general",
+   "impacto": 0,
+   "puntos": 0,
+   "titular": "Zacks.com featured highlights include Parker-Hannifin, TE Connectivity, Arista Networks, Host Hotels & Resorts and United Rentals",
+   "resumen": "PH, TEL, ANET, HST and URI stand out as high-ROE stocks offering attractive earnings growth prospects amid inflation concerns and market volatility.",
+   "fuente": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=2f58fde7140a2907c15674ea36eb9dbc98e633a00041d0f8eefe59643bef2b18",
+   "nota_ticker": 5,
    "semaforo": "verde"
   },
   {
@@ -145,22 +145,6 @@
    "resumen": "Brown Advisory, an investment management company, released its third-quarter 2026 investor letter for “Brown Advisory Large-Cap Growth Strategy.” The letter can be downloaded here. The Strategy outperformed its benchmark during the quarter, returning 3.2%, net of fees, compared to the Russell 1000® Growth Index, which returned 0.9%. On a YTD basis, the strategy continues to […]",
    "fuente": "Yahoo",
    "url": "https://finnhub.io/api/news?id=f7fbc9b536347c84c733bef1ccea59cdfa09722ecf3da578290f416474394a19",
-   "nota_ticker": 5,
-   "semaforo": "verde"
-  },
-  {
-   "id": "a577e130e5",
-   "ticker": "ANET",
-   "lista": "SWINGUP",
-   "rank": 2,
-   "fecha": "2026-12-15",
-   "tipo": "general",
-   "impacto": 0,
-   "puntos": 0,
-   "titular": "Investors Heavily Search Arista Networks, Inc. (ANET): Here is What You Need to Know",
-   "resumen": "Zacks.com users have recently been watching Arista Networks (ANET) quite a bit. Thus, it is worth knowing the facts that could determine the stock's prospects.",
-   "fuente": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=9c8d61a50ba5a4ce882736b67f1e2bf6675fd81944a29b65c1395918dc2b2895",
    "nota_ticker": 5,
    "semaforo": "verde"
   },
