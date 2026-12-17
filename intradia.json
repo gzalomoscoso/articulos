@@ -1,90 +1,73 @@
 {
- "generado": "2026-12-16T15:08:07Z",
- "sesion": "2026-12-16",
- "hora_ny": "10:08",
- "minuto_sesion": 38,
+ "generado": "2026-12-17T14:52:08Z",
+ "sesion": "2026-12-17",
+ "hora_ny": "09:52",
+ "minuto_sesion": 22,
  "ventana": "abierta",
  "candidatas": [
   {
-   "ticker": "XENE",
-   "veredicto": "FASE0",
-   "precio": 53.89,
-   "cambio_pct": 27.3,
-   "rvol_real": 11.56,
-   "atr14": 2.25,
-   "fallas": [
-    "pullback 46% > 35%"
-   ]
+   "ticker": "WOLF",
+   "veredicto": "PASA",
+   "precio": 28.12,
+   "cambio_pct": 30.03,
+   "rvol_real": 16.22,
+   "atr14": 2.46
   },
   {
-   "ticker": "ALKS",
-   "veredicto": "FASE0",
-   "precio": 62.59,
-   "cambio_pct": 17.22,
-   "rvol_real": 6.76,
-   "atr14": 2.64,
-   "fallas": [
-    "pullback 49% > 35%"
-   ]
-  },
-  {
-   "ticker": "FRVO",
-   "veredicto": "FASE0",
-   "precio": 15.69,
-   "cambio_pct": 16.22,
-   "rvol_real": 3.22,
-   "atr14": 1.26,
-   "fallas": [
-    "pullback 40% > 35%"
-   ]
+   "ticker": "CIFR",
+   "veredicto": "PASA",
+   "precio": 7.84,
+   "cambio_pct": 18.97,
+   "rvol_real": 5.3,
+   "atr14": 0.92
   }
  ],
  "cerca": [
   {
-   "ticker": "JBL",
-   "precio": 272.6,
-   "cambio_pct": 14.73,
-   "rvol_real": 6.72,
+   "ticker": "MRNA",
+   "precio": 247.14,
+   "cambio_pct": 11.91,
+   "rvol_real": 7.79,
    "fallas": [
-    "sube +14.7% < 15%"
+    "sube +11.9% < 15%"
    ]
   },
   {
-   "ticker": "ORKA",
-   "precio": 118.0,
-   "cambio_pct": 12.07,
-   "rvol_real": 8.25,
+   "ticker": "IREN",
+   "precio": 13.54,
+   "cambio_pct": 10.21,
+   "rvol_real": 3.86,
    "fallas": [
-    "sube +12.1% < 15%"
+    "sube +10.2% < 15%"
    ]
   },
   {
-   "ticker": "EXK",
-   "precio": 7.62,
-   "cambio_pct": 13.66,
-   "rvol_real": 11.44,
+   "ticker": "ARM",
+   "precio": 189.12,
+   "cambio_pct": 10.73,
+   "rvol_real": 3.26,
    "fallas": [
-    "sube +13.7% < 15%"
+    "sube +10.7% < 15%"
    ]
   },
   {
-   "ticker": "SNDK",
-   "precio": 90.53,
-   "cambio_pct": 10.07,
-   "rvol_real": 2.35,
+   "ticker": "NBIS",
+   "precio": 103.93,
+   "cambio_pct": 11.27,
+   "rvol_real": 2.58,
    "fallas": [
-    "sube +10.1% < 15%",
-    "RVOL real 2.3x < 3.0x: sin interes"
+    "sube +11.3% < 15%",
+    "RVOL real 2.6x < 3.0x: sin interes"
    ]
   },
   {
-   "ticker": "CBRS",
-   "precio": 122.55,
-   "cambio_pct": 12.46,
-   "rvol_real": 2.16,
+   "ticker": "ASTS",
+   "precio": 25.84,
+   "cambio_pct": 12.25,
+   "rvol_real": 1.89,
    "fallas": [
-    "sube +12.5% < 15%",
-    "RVOL real 2.2x < 3.0x: sin interes"
+    "sube +12.2% < 15%",
+    "RVOL real 1.9x < 3.0x: sin interes"
    ]
   }
  ]
