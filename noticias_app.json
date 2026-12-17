@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generado": "2026-12-17T02:14:03Z",
+ "generado": "2026-12-17T11:34:11Z",
  "para_sesion": "2026-12-17",
  "nota": "Información, no regla. Titulares y resumen en inglés (Finnhub). impacto: 5 positivo, 9 negativo, 0 neutro.",
  "tarjetas": [
@@ -101,6 +101,22 @@
    "semaforo": "verde"
   },
   {
+   "id": "dc2720a4af",
+   "ticker": "AMAT",
+   "lista": "SP250",
+   "rank": 3,
+   "fecha": "2026-12-17",
+   "tipo": "general",
+   "impacto": 0,
+   "puntos": 0,
+   "titular": "Applied Materials Stock Gets An AI Sales Boost As Taiwan Demand Grows",
+   "resumen": "Applied Materials reported its biggest sales quarter in history in fall 2026, with demand tied to AI related chip equipment, a larger contribution from Taiwan, and a newly affirmed quarterly dividend of US$0.53 per share scheduled for March 2027. Record orders backed by eight quarter customer forecasts, a US$25.76b backlog, and a shift toward leading edge capacity projects indicate an Applied Materials revenue mix increasingly tied to AI centric manufacturing rather than legacy China...",
+   "fuente": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=3e544e1c230e91e334e359ada8afd61691a00315182c6af818bfc8a240b75ae3",
+   "nota_ticker": 5,
+   "semaforo": "verde"
+  },
+  {
    "id": "40fc5a6c34",
    "ticker": "AMAT",
    "lista": "SP250",
@@ -113,22 +129,6 @@
    "resumen": "Key TakeawaysBank of America cut its Applied Materials (AMAT:NASDAQ) price target to $370 from $520 and kept its Buy rating, after the stock fell 51% over the past six months. The business has held up: Applied just reported record results and guided higher, and analysts have raised their earnings estimates over the past three months.",
    "fuente": "Yahoo",
    "url": "https://finnhub.io/api/news?id=f3b318f039efc300d7829c40ea8849836a43090ab8fe12c114c187f254d65e8c",
-   "nota_ticker": 5,
-   "semaforo": "verde"
-  },
-  {
-   "id": "dc647ffcea",
-   "ticker": "AMAT",
-   "lista": "SP250",
-   "rank": 3,
-   "fecha": "2026-12-16",
-   "tipo": "general",
-   "impacto": 0,
-   "puntos": 0,
-   "titular": "Cantor Fitzgerald Maintains Overweight on Applied Materials, Lowers Price Target to $425",
-   "resumen": "Cantor Fitzgerald  analyst C.J. Muse   maintains Applied Materials (NASDAQ:AMAT) with a Overweight and lowers the price target from $550 to $425.",
-   "fuente": "Benzinga",
-   "url": "https://finnhub.io/api/news?id=97625553b2ac0c3761f2aba124e7ed77b9a7041283246ecd12fc8786e725ebc7",
    "nota_ticker": 5,
    "semaforo": "verde"
   }
