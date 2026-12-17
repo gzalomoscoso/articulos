@@ -1,90 +1,94 @@
 {
- "generado": "2026-12-16T17:00:13Z",
- "sesion": "2026-12-16",
- "hora_ny": "12:00",
- "minuto_sesion": 150,
+ "generado": "2026-12-17T15:30:09Z",
+ "sesion": "2026-12-17",
+ "hora_ny": "10:30",
+ "minuto_sesion": 60,
  "ventana": "cerrada",
  "operable": false,
  "tipo": "radar",
  "nota": "Registro fuera de la ventana de las 10:00. NO operable: se mide antes de usarlo.",
  "candidatas": [
   {
-   "ticker": "XENE",
-   "veredicto": "FASE0",
-   "precio": 52.41,
-   "cambio_pct": 23.81,
-   "rvol_real": 6.23,
-   "atr14": 2.25,
-   "fallas": [
-    "precio 52.41 bajo VWAP x0,997 (53.45)",
-    "pullback 87% > 35%"
-   ]
-  },
-  {
-   "ticker": "ALKS",
+   "ticker": "WOLF",
    "veredicto": "PASA",
-   "precio": 65.82,
-   "cambio_pct": 23.28,
-   "rvol_real": 5.96,
-   "atr14": 2.76
+   "precio": 28.61,
+   "cambio_pct": 32.21,
+   "rvol_real": 10.04,
+   "atr14": 2.46
   },
   {
-   "ticker": "WOR",
-   "veredicto": "FASE0",
-   "precio": 63.03,
-   "cambio_pct": 16.08,
-   "rvol_real": 4.72,
-   "atr14": 2.59,
-   "fallas": [
-    "precio 63.03 bajo VWAP x0,997 (63.13)",
-    "pullback 45% > 35%"
-   ]
+   "ticker": "PPCB",
+   "veredicto": "PASA",
+   "precio": 5.11,
+   "cambio_pct": 40.77,
+   "rvol_real": 25.59,
+   "atr14": 0.6
+  },
+  {
+   "ticker": "MRNA",
+   "veredicto": "PASA",
+   "precio": 272.93,
+   "cambio_pct": 23.59,
+   "rvol_real": 5.57,
+   "atr14": 19.41
+  },
+  {
+   "ticker": "CIFR",
+   "veredicto": "PASA",
+   "precio": 7.72,
+   "cambio_pct": 17.22,
+   "rvol_real": 4.0,
+   "atr14": 0.92
   }
  ],
  "cerca": [
   {
-   "ticker": "ORKA",
-   "precio": 120.91,
-   "cambio_pct": 14.84,
-   "rvol_real": 6.66,
+   "ticker": "IREN",
+   "precio": 13.65,
+   "cambio_pct": 11.11,
+   "rvol_real": 2.74,
    "fallas": [
-    "sube +14.8% < 15%"
+    "sube +11.1% < 15%",
+    "RVOL real 2.7x < 3.0x: sin interes"
    ]
   },
   {
-   "ticker": "EXK",
-   "precio": 7.62,
-   "cambio_pct": 13.66,
-   "rvol_real": 7.91,
-   "fallas": [
-    "sube +13.7% < 15%"
-   ]
-  },
-  {
-   "ticker": "JBL",
-   "precio": 270.98,
-   "cambio_pct": 14.07,
-   "rvol_real": 4.52,
-   "fallas": [
-    "sube +14.1% < 15%"
-   ]
-  },
-  {
-   "ticker": "FRVO",
-   "precio": 16.51,
-   "cambio_pct": 22.3,
+   "ticker": "ARM",
+   "precio": 189.02,
+   "cambio_pct": 10.67,
    "rvol_real": 2.45,
    "fallas": [
-    "RVOL real 2.5x < 3.0x: sin interes"
+    "sube +10.7% < 15%",
+    "RVOL real 2.4x < 3.0x: sin interes"
    ]
   },
   {
-   "ticker": "ABSI",
-   "precio": 7.61,
-   "cambio_pct": 11.02,
-   "rvol_real": 6.29,
+   "ticker": "TEM",
+   "precio": 64.81,
+   "cambio_pct": 11.03,
+   "rvol_real": 1.97,
    "fallas": [
-    "sube +11.0% < 15%"
+    "sube +11.0% < 15%",
+    "RVOL real 2.0x < 3.0x: sin interes"
+   ]
+  },
+  {
+   "ticker": "BMNR",
+   "precio": 11.8,
+   "cambio_pct": 10.74,
+   "rvol_real": 1.82,
+   "fallas": [
+    "sube +10.7% < 15%",
+    "RVOL real 1.8x < 3.0x: sin interes"
+   ]
+  },
+  {
+   "ticker": "KMX",
+   "precio": 56.16,
+   "cambio_pct": 13.65,
+   "rvol_real": 3.16,
+   "fallas": [
+    "sube +13.7% < 15%"
    ]
   }
  ]
