@@ -1,18 +1,19 @@
 {
- "generado": "2026-12-18T14:52:11Z",
+ "generado": "2026-12-18T15:00:03Z",
  "sesion": "2026-12-18",
- "hora_ny": "09:52",
- "minuto_sesion": 22,
+ "hora_ny": "10:00",
+ "minuto_sesion": 30,
  "ventana": "abierta",
- "candidatas": [
+ "candidatas": [],
+ "cerca": [
   {
    "ticker": "BB",
-   "veredicto": "PASA",
-   "precio": 13.48,
-   "cambio_pct": 15.12,
-   "rvol_real": 10.04,
-   "atr14": 0.73
+   "precio": 13.29,
+   "cambio_pct": 13.74,
+   "rvol_real": 9.52,
+   "fallas": [
+    "sube +13.7% < 15%"
+   ]
   }
- ],
- "cerca": []
+ ]
 }
