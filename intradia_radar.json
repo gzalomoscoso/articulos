@@ -1,109 +1,41 @@
 {
- "generado": "2026-12-17T17:00:14Z",
- "sesion": "2026-12-17",
- "hora_ny": "12:00",
- "minuto_sesion": 150,
+ "generado": "2026-12-18T15:30:03Z",
+ "sesion": "2026-12-18",
+ "hora_ny": "10:30",
+ "minuto_sesion": 60,
  "ventana": "cerrada",
  "operable": false,
  "tipo": "radar",
  "nota": "Registro fuera de la ventana de las 10:00. NO operable: se mide antes de usarlo.",
- "candidatas": [
-  {
-   "ticker": "WOLF",
-   "veredicto": "PASA",
-   "precio": 29.62,
-   "cambio_pct": 36.89,
-   "rvol_real": 7.45,
-   "atr14": 2.52
-  },
-  {
-   "ticker": "SKIL",
-   "veredicto": "PASA",
-   "precio": 5.19,
-   "cambio_pct": 42.29,
-   "rvol_real": 15.58,
-   "atr14": 0.55
-  },
-  {
-   "ticker": "PPCB",
-   "veredicto": "FASE0",
-   "precio": 5.11,
-   "cambio_pct": 40.77,
-   "rvol_real": 13.96,
-   "atr14": 0.6,
-   "fallas": [
-    "precio 4.78 bajo VWAP x0,997 (4.93)",
-    "pullback 60% > 35%"
-   ]
-  },
-  {
-   "ticker": "OCC",
-   "veredicto": "FASE0",
-   "precio": 12.77,
-   "cambio_pct": 58.65,
-   "rvol_real": 144.3,
-   "atr14": 1.21,
-   "fallas": [
-    "pullback 40% > 35%"
-   ]
-  },
-  {
-   "ticker": "MRNA",
-   "veredicto": "PASA",
-   "precio": 274.65,
-   "cambio_pct": 24.37,
-   "rvol_real": 4.28,
-   "atr14": 19.88
-  }
- ],
+ "candidatas": [],
  "cerca": [
   {
-   "ticker": "CIFR",
-   "precio": 7.57,
-   "cambio_pct": 14.87,
-   "rvol_real": 2.88,
+   "ticker": "BB",
+   "precio": 13.14,
+   "cambio_pct": 12.25,
+   "rvol_real": 7.93,
    "fallas": [
-    "sube +14.9% < 15%",
-    "RVOL real 2.9x < 3.0x: sin interes"
+    "sube +12.2% < 15%"
    ]
   },
   {
-   "ticker": "IREN",
-   "precio": 13.73,
-   "cambio_pct": 11.72,
-   "rvol_real": 2.14,
+   "ticker": "QNT",
+   "precio": 65.66,
+   "cambio_pct": 12.74,
+   "rvol_real": 2.99,
    "fallas": [
-    "sube +11.7% < 15%",
-    "RVOL real 2.1x < 3.0x: sin interes"
+    "sube +12.7% < 15%",
+    "RVOL real 3.0x < 3.0x: sin interes"
    ]
   },
   {
-   "ticker": "NVDA",
-   "precio": 136.25,
-   "cambio_pct": 10.52,
-   "rvol_real": 2.16,
+   "ticker": "RGTI",
+   "precio": 12.58,
+   "cambio_pct": 11.82,
+   "rvol_real": 2.37,
    "fallas": [
-    "sube +10.5% < 15%",
-    "RVOL real 2.2x < 3.0x: sin interes"
-   ]
-  },
-  {
-   "ticker": "ARM",
-   "precio": 190.71,
-   "cambio_pct": 11.66,
-   "rvol_real": 2.18,
-   "fallas": [
-    "sube +11.7% < 15%",
-    "RVOL real 2.2x < 3.0x: sin interes"
-   ]
-  },
-  {
-   "ticker": "KMX",
-   "precio": 57.79,
-   "cambio_pct": 16.94,
-   "rvol_real": 2.68,
-   "fallas": [
-    "RVOL real 2.7x < 3.0x: sin interes"
+    "sube +11.8% < 15%",
+    "RVOL real 2.4x < 3.0x: sin interes"
    ]
   }
  ]
