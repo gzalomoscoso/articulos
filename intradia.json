@@ -1,86 +1,18 @@
 {
- "generado": "2026-12-17T15:08:08Z",
- "sesion": "2026-12-17",
- "hora_ny": "10:08",
- "minuto_sesion": 38,
+ "generado": "2026-12-18T14:52:11Z",
+ "sesion": "2026-12-18",
+ "hora_ny": "09:52",
+ "minuto_sesion": 22,
  "ventana": "abierta",
  "candidatas": [
   {
-   "ticker": "WOLF",
-   "veredicto": "FASE0",
-   "precio": 27.83,
-   "cambio_pct": 28.6,
-   "rvol_real": 12.25,
-   "atr14": 2.46,
-   "fallas": [
-    "pullback 41% > 35%"
-   ]
-  },
-  {
-   "ticker": "MRNA",
+   "ticker": "BB",
    "veredicto": "PASA",
-   "precio": 261.84,
-   "cambio_pct": 18.57,
-   "rvol_real": 6.22,
-   "atr14": 18.63
-  },
-  {
-   "ticker": "CIFR",
-   "veredicto": "PASA",
-   "precio": 7.93,
-   "cambio_pct": 20.32,
-   "rvol_real": 4.76,
-   "atr14": 0.92
+   "precio": 13.48,
+   "cambio_pct": 15.12,
+   "rvol_real": 10.04,
+   "atr14": 0.73
   }
  ],
- "cerca": [
-  {
-   "ticker": "PPCB",
-   "precio": 4.95,
-   "cambio_pct": 36.36,
-   "rvol_real": 31.14,
-   "fallas": [
-    "precio/accion $4.95 < $5.00"
-   ]
-  },
-  {
-   "ticker": "IREN",
-   "precio": 13.69,
-   "cambio_pct": 11.39,
-   "rvol_real": 3.14,
-   "fallas": [
-    "sube +11.4% < 15%"
-   ]
-  },
-  {
-   "ticker": "ARM",
-   "precio": 188.75,
-   "cambio_pct": 10.51,
-   "rvol_real": 2.72,
-   "fallas": [
-    "sube +10.5% < 15%",
-    "RVOL real 2.7x < 3.0x: sin interes"
-   ]
-  },
-  {
-   "ticker": "BMNR",
-   "precio": 11.89,
-   "cambio_pct": 11.54,
-   "rvol_real": 2.13,
-   "fallas": [
-    "sube +11.5% < 15%",
-    "RVOL real 2.1x < 3.0x: sin interes"
-   ]
-  },
-  {
-   "ticker": "TEM",
-   "precio": 64.33,
-   "cambio_pct": 10.21,
-   "rvol_real": 2.08,
-   "fallas": [
-    "sube +10.2% < 15%",
-    "RVOL real 2.1x < 3.0x: sin interes"
-   ]
-  }
- ]
+ "cerca": []
 }
