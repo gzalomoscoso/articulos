@@ -1,18 +1,38 @@
 {
- "generado": "2026-12-18T15:00:03Z",
+ "generado": "2026-12-18T15:08:04Z",
  "sesion": "2026-12-18",
- "hora_ny": "10:00",
- "minuto_sesion": 30,
+ "hora_ny": "10:08",
+ "minuto_sesion": 38,
  "ventana": "abierta",
  "candidatas": [],
  "cerca": [
   {
    "ticker": "BB",
-   "precio": 13.29,
-   "cambio_pct": 13.74,
-   "rvol_real": 9.52,
+   "precio": 13.4,
+   "cambio_pct": 14.41,
+   "rvol_real": 8.86,
    "fallas": [
-    "sube +13.7% < 15%"
+    "sube +14.4% < 15%"
+   ]
+  },
+  {
+   "ticker": "RGTI",
+   "precio": 12.42,
+   "cambio_pct": 10.41,
+   "rvol_real": 2.26,
+   "fallas": [
+    "sube +10.4% < 15%",
+    "RVOL real 2.3x < 3.0x: sin interes"
+   ]
+  },
+  {
+   "ticker": "QNT",
+   "precio": 64.8,
+   "cambio_pct": 11.26,
+   "rvol_real": 2.44,
+   "fallas": [
+    "sube +11.3% < 15%",
+    "RVOL real 2.4x < 3.0x: sin interes"
    ]
   }
  ]
