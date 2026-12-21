@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-21T15:30:06Z",
+ "generado": "2026-12-21T17:00:06Z",
  "sesion": "2026-12-21",
- "hora_ny": "10:30",
- "minuto_sesion": 60,
+ "hora_ny": "12:00",
+ "minuto_sesion": 150,
  "ventana": "cerrada",
  "operable": false,
  "tipo": "radar",
@@ -10,30 +10,36 @@
  "candidatas": [
   {
    "ticker": "CARS",
-   "veredicto": "PASA",
-   "precio": 17.07,
-   "cambio_pct": 33.05,
-   "rvol_real": 14.8,
-   "atr14": 0.82
+   "veredicto": "FASE0",
+   "precio": 17.0,
+   "cambio_pct": 32.52,
+   "rvol_real": 16.13,
+   "atr14": 0.82,
+   "fallas": [
+    "pullback 72% > 35%"
+   ]
   },
   {
    "ticker": "ASTS",
-   "veredicto": "PASA",
-   "precio": 34.45,
-   "cambio_pct": 22.51,
-   "rvol_real": 6.79,
-   "atr14": 3.07
+   "veredicto": "FASE0",
+   "precio": 32.95,
+   "cambio_pct": 17.16,
+   "rvol_real": 5.34,
+   "atr14": 3.07,
+   "fallas": [
+    "precio 32.90 bajo VWAP x0,997 (34.02)",
+    "pullback 84% > 35%"
+   ]
   }
  ],
  "cerca": [
   {
-   "ticker": "ONDS",
-   "precio": 5.15,
-   "cambio_pct": 10.04,
-   "rvol_real": 2.65,
+   "ticker": "AGLT",
+   "precio": 14.97,
+   "cambio_pct": 10.95,
+   "rvol_real": 3.48,
    "fallas": [
-    "sube +10.0% < 15%",
-    "RVOL real 2.6x < 3.0x: sin interes"
+    "sube +10.9% < 15%"
    ]
   }
  ]
