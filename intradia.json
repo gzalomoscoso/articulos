@@ -1,38 +1,50 @@
 {
- "generado": "2026-12-18T15:08:04Z",
- "sesion": "2026-12-18",
- "hora_ny": "10:08",
- "minuto_sesion": 38,
+ "generado": "2026-12-21T14:52:07Z",
+ "sesion": "2026-12-21",
+ "hora_ny": "09:52",
+ "minuto_sesion": 22,
  "ventana": "abierta",
- "candidatas": [],
+ "candidatas": [
+  {
+   "ticker": "ASTS",
+   "veredicto": "FASE0",
+   "precio": 34.18,
+   "cambio_pct": 21.55,
+   "rvol_real": 8.53,
+   "atr14": 3.06,
+   "fallas": [
+    "pullback 43% > 35%"
+   ]
+  },
+  {
+   "ticker": "CARS",
+   "veredicto": "FASE0",
+   "precio": 17.03,
+   "cambio_pct": 32.74,
+   "rvol_real": 23.2,
+   "atr14": 0.82,
+   "fallas": [
+    "pullback 60% > 35%"
+   ]
+  }
+ ],
  "cerca": [
   {
-   "ticker": "BB",
-   "precio": 13.4,
-   "cambio_pct": 14.41,
-   "rvol_real": 8.86,
+   "ticker": "XE",
+   "precio": 10.54,
+   "cambio_pct": 10.81,
+   "rvol_real": 11.08,
    "fallas": [
-    "sube +14.4% < 15%"
+    "sube +10.8% < 15%"
    ]
   },
   {
-   "ticker": "RGTI",
-   "precio": 12.42,
-   "cambio_pct": 10.41,
-   "rvol_real": 2.26,
+   "ticker": "ONDS",
+   "precio": 5.25,
+   "cambio_pct": 12.07,
+   "rvol_real": 3.68,
    "fallas": [
-    "sube +10.4% < 15%",
-    "RVOL real 2.3x < 3.0x: sin interes"
-   ]
-  },
-  {
-   "ticker": "QNT",
-   "precio": 64.8,
-   "cambio_pct": 11.26,
-   "rvol_real": 2.44,
-   "fallas": [
-    "sube +11.3% < 15%",
-    "RVOL real 2.4x < 3.0x: sin interes"
+    "sube +12.1% < 15%"
    ]
   }
  ]
