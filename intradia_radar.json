@@ -1,59 +1,39 @@
 {
- "generado": "2026-12-18T17:00:10Z",
- "sesion": "2026-12-18",
- "hora_ny": "12:00",
- "minuto_sesion": 150,
+ "generado": "2026-12-21T15:30:06Z",
+ "sesion": "2026-12-21",
+ "hora_ny": "10:30",
+ "minuto_sesion": 60,
  "ventana": "cerrada",
  "operable": false,
  "tipo": "radar",
  "nota": "Registro fuera de la ventana de las 10:00. NO operable: se mide antes de usarlo.",
- "candidatas": [],
+ "candidatas": [
+  {
+   "ticker": "CARS",
+   "veredicto": "PASA",
+   "precio": 17.07,
+   "cambio_pct": 33.05,
+   "rvol_real": 14.8,
+   "atr14": 0.82
+  },
+  {
+   "ticker": "ASTS",
+   "veredicto": "PASA",
+   "precio": 34.45,
+   "cambio_pct": 22.51,
+   "rvol_real": 6.79,
+   "atr14": 3.07
+  }
+ ],
  "cerca": [
   {
-   "ticker": "BB",
-   "precio": 13.4,
-   "cambio_pct": 14.47,
-   "rvol_real": 5.92,
+   "ticker": "ONDS",
+   "precio": 5.15,
+   "cambio_pct": 10.04,
+   "rvol_real": 2.65,
    "fallas": [
-    "sube +14.5% < 15%"
-   ]
-  },
-  {
-   "ticker": "RGTI",
-   "precio": 12.44,
-   "cambio_pct": 10.58,
-   "rvol_real": 1.89,
-   "fallas": [
-    "sube +10.6% < 15%",
-    "RVOL real 1.9x < 3.0x: sin interes"
-   ]
-  },
-  {
-   "ticker": "QNT",
-   "precio": 64.76,
-   "cambio_pct": 11.2,
-   "rvol_real": 2.32,
-   "fallas": [
-    "sube +11.2% < 15%",
-    "RVOL real 2.3x < 3.0x: sin interes"
-   ]
-  },
-  {
-   "ticker": "LEGN",
-   "precio": 20.14,
-   "cambio_pct": 11.46,
-   "rvol_real": 3.01,
-   "fallas": [
-    "sube +11.5% < 15%"
-   ]
-  },
-  {
-   "ticker": "ARQQ",
-   "precio": 18.79,
-   "cambio_pct": 11.38,
-   "rvol_real": 4.56,
-   "fallas": [
-    "sube +11.4% < 15%"
+    "sube +10.0% < 15%",
+    "RVOL real 2.6x < 3.0x: sin interes"
    ]
   }
  ]
