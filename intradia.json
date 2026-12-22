@@ -1,42 +1,18 @@
 {
- "generado": "2026-12-21T15:08:08Z",
- "sesion": "2026-12-21",
- "hora_ny": "10:08",
- "minuto_sesion": 38,
+ "generado": "2026-12-22T14:52:06Z",
+ "sesion": "2026-12-22",
+ "hora_ny": "09:52",
+ "minuto_sesion": 22,
  "ventana": "abierta",
  "candidatas": [
   {
-   "ticker": "CARS",
-   "veredicto": "FASE0",
-   "precio": 17.02,
-   "cambio_pct": 32.63,
-   "rvol_real": 17.8,
-   "atr14": 0.82,
-   "fallas": [
-    "pullback 70% > 35%"
-   ]
-  },
-  {
-   "ticker": "ASTS",
-   "veredicto": "FASE0",
-   "precio": 34.12,
-   "cambio_pct": 21.34,
-   "rvol_real": 7.37,
-   "atr14": 3.06,
-   "fallas": [
-    "pullback 44% > 35%"
-   ]
+   "ticker": "SIF",
+   "veredicto": "PASA",
+   "precio": 31.92,
+   "cambio_pct": 47.3,
+   "rvol_real": 96.17,
+   "atr14": 2.08
   }
  ],
- "cerca": [
-  {
-   "ticker": "ONDS",
-   "precio": 5.16,
-   "cambio_pct": 10.26,
-   "rvol_real": 3.06,
-   "fallas": [
-    "sube +10.3% < 15%"
-   ]
-  }
- ]
+ "cerca": []
 }
