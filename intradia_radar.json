@@ -1,45 +1,71 @@
 {
- "generado": "2026-12-21T17:00:06Z",
- "sesion": "2026-12-21",
- "hora_ny": "12:00",
- "minuto_sesion": 150,
+ "generado": "2026-12-22T15:30:07Z",
+ "sesion": "2026-12-22",
+ "hora_ny": "10:30",
+ "minuto_sesion": 60,
  "ventana": "cerrada",
  "operable": false,
  "tipo": "radar",
  "nota": "Registro fuera de la ventana de las 10:00. NO operable: se mide antes de usarlo.",
  "candidatas": [
   {
-   "ticker": "CARS",
-   "veredicto": "FASE0",
-   "precio": 17.0,
-   "cambio_pct": 32.52,
-   "rvol_real": 16.13,
-   "atr14": 0.82,
-   "fallas": [
-    "pullback 72% > 35%"
-   ]
+   "ticker": "SIF",
+   "veredicto": "PASA",
+   "precio": 31.9,
+   "cambio_pct": 47.21,
+   "rvol_real": 59.27,
+   "atr14": 2.08
   },
   {
-   "ticker": "ASTS",
+   "ticker": "WYY",
    "veredicto": "FASE0",
-   "precio": 32.95,
-   "cambio_pct": 17.16,
-   "rvol_real": 5.34,
-   "atr14": 3.07,
+   "precio": 10.6,
+   "cambio_pct": 21.14,
+   "rvol_real": 131.31,
+   "atr14": 0.87,
    "fallas": [
-    "precio 32.90 bajo VWAP x0,997 (34.02)",
-    "pullback 84% > 35%"
+    "precio 10.60 bajo VWAP x0,997 (11.44)",
+    "pullback 83% > 35%"
    ]
   }
  ],
  "cerca": [
   {
-   "ticker": "AGLT",
-   "precio": 14.97,
-   "cambio_pct": 10.95,
-   "rvol_real": 3.48,
+   "ticker": "MP",
+   "precio": 40.88,
+   "cambio_pct": 14.11,
+   "rvol_real": 8.49,
    "fallas": [
-    "sube +10.9% < 15%"
+    "sube +14.1% < 15%"
+   ]
+  },
+  {
+   "ticker": "USAR",
+   "precio": 5.85,
+   "cambio_pct": 12.51,
+   "rvol_real": 6.07,
+   "fallas": [
+    "sube +12.5% < 15%"
+   ]
+  },
+  {
+   "ticker": "UUUU",
+   "precio": 6.43,
+   "cambio_pct": 10.56,
+   "rvol_real": 2.95,
+   "fallas": [
+    "sube +10.6% < 15%",
+    "RVOL real 3.0x < 3.0x: sin interes"
+   ]
+  },
+  {
+   "ticker": "FLO",
+   "precio": 5.2,
+   "cambio_pct": 14.04,
+   "rvol_real": 2.9,
+   "fallas": [
+    "sube +14.0% < 15%",
+    "RVOL real 2.9x < 3.0x: sin interes"
    ]
   }
  ]
