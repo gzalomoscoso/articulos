@@ -1,18 +1,40 @@
 {
- "generado": "2026-12-22T14:52:06Z",
+ "generado": "2026-12-22T15:00:05Z",
  "sesion": "2026-12-22",
- "hora_ny": "09:52",
- "minuto_sesion": 22,
+ "hora_ny": "10:00",
+ "minuto_sesion": 30,
  "ventana": "abierta",
  "candidatas": [
   {
    "ticker": "SIF",
-   "veredicto": "PASA",
-   "precio": 31.92,
-   "cambio_pct": 47.3,
-   "rvol_real": 96.17,
-   "atr14": 2.08
+   "veredicto": "FASE0",
+   "precio": 31.96,
+   "cambio_pct": 46.35,
+   "rvol_real": 79.36,
+   "atr14": 2.08,
+   "fallas": [
+    "pullback 63% > 35%"
+   ]
   }
  ],
- "cerca": []
+ "cerca": [
+  {
+   "ticker": "MP",
+   "precio": 40.03,
+   "cambio_pct": 11.69,
+   "rvol_real": 7.83,
+   "fallas": [
+    "sube +11.7% < 15%"
+   ]
+  },
+  {
+   "ticker": "FLO",
+   "precio": 5.11,
+   "cambio_pct": 12.06,
+   "rvol_real": 3.7,
+   "fallas": [
+    "sube +12.1% < 15%"
+   ]
+  }
+ ]
 }
