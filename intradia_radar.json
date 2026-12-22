@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-22T15:30:07Z",
+ "generado": "2026-12-22T17:00:08Z",
  "sesion": "2026-12-22",
- "hora_ny": "10:30",
- "minuto_sesion": 60,
+ "hora_ny": "12:00",
+ "minuto_sesion": 150,
  "ventana": "cerrada",
  "operable": false,
  "tipo": "radar",
@@ -10,62 +10,44 @@
  "candidatas": [
   {
    "ticker": "SIF",
-   "veredicto": "PASA",
-   "precio": 31.9,
-   "cambio_pct": 47.21,
-   "rvol_real": 59.27,
-   "atr14": 2.08
+   "veredicto": "FASE0",
+   "precio": 31.81,
+   "cambio_pct": 46.79,
+   "rvol_real": 40.34,
+   "atr14": 2.08,
+   "fallas": [
+    "pullback 74% > 35%"
+   ]
   },
   {
    "ticker": "WYY",
    "veredicto": "FASE0",
-   "precio": 10.6,
-   "cambio_pct": 21.14,
-   "rvol_real": 131.31,
+   "precio": 10.7,
+   "cambio_pct": 22.28,
+   "rvol_real": 80.62,
    "atr14": 0.87,
    "fallas": [
-    "precio 10.60 bajo VWAP x0,997 (11.44)",
-    "pullback 83% > 35%"
+    "precio 10.70 bajo VWAP x0,997 (11.36)",
+    "pullback 78% > 35%"
    ]
+  },
+  {
+   "ticker": "FLO",
+   "veredicto": "PASA",
+   "precio": 5.43,
+   "cambio_pct": 19.19,
+   "rvol_real": 3.8,
+   "atr14": 0.36
   }
  ],
  "cerca": [
   {
    "ticker": "MP",
-   "precio": 40.88,
-   "cambio_pct": 14.11,
-   "rvol_real": 8.49,
+   "precio": 39.48,
+   "cambio_pct": 10.19,
+   "rvol_real": 7.28,
    "fallas": [
-    "sube +14.1% < 15%"
-   ]
-  },
-  {
-   "ticker": "USAR",
-   "precio": 5.85,
-   "cambio_pct": 12.51,
-   "rvol_real": 6.07,
-   "fallas": [
-    "sube +12.5% < 15%"
-   ]
-  },
-  {
-   "ticker": "UUUU",
-   "precio": 6.43,
-   "cambio_pct": 10.56,
-   "rvol_real": 2.95,
-   "fallas": [
-    "sube +10.6% < 15%",
-    "RVOL real 3.0x < 3.0x: sin interes"
-   ]
-  },
-  {
-   "ticker": "FLO",
-   "precio": 5.2,
-   "cambio_pct": 14.04,
-   "rvol_real": 2.9,
-   "fallas": [
-    "sube +14.0% < 15%",
-    "RVOL real 2.9x < 3.0x: sin interes"
+    "sube +10.2% < 15%"
    ]
   }
  ]
