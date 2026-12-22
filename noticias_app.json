@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generado": "2026-12-22T02:16:11Z",
+ "generado": "2026-12-22T11:35:42Z",
  "para_sesion": "2026-12-22",
  "nota": "Información, no regla. Titulares y resumen en inglés (Finnhub). impacto: 5 positivo, 9 negativo, 0 neutro.",
  "tarjetas": [
@@ -97,7 +97,7 @@
    "resumen": null,
    "fuente": "Finnhub + Yahoo",
    "url": null,
-   "nota_ticker": 2,
+   "nota_ticker": 1,
    "semaforo": "ambar"
   },
   {
@@ -113,7 +113,7 @@
    "resumen": null,
    "fuente": null,
    "url": "https://finnhub.io/api/news?id=ffaff41663eed0ff0e006d7ad4ee0397e29098faeb711ed7a6bf1f002c746852",
-   "nota_ticker": 2,
+   "nota_ticker": 1,
    "semaforo": "ambar"
   },
   {
@@ -213,36 +213,20 @@
    "semaforo": "verde"
   },
   {
-   "id": "6fc5b8e093",
-   "ticker": "WAT",
+   "id": "4281f9b307",
+   "ticker": "CTAS",
    "lista": "SWINGUP",
-   "rank": 24,
-   "fecha": "2026-12-14",
-   "tipo": "mejora",
+   "rank": 28,
+   "fecha": "2026-12-17",
+   "tipo": "previsiones",
    "impacto": 5,
-   "puntos": 1,
-   "titular": "JP Morgan Upgrades Waters to Overweight, Raises Price Target to $570",
-   "resumen": "JP Morgan  analyst Casey Woodring   upgrades Waters (NYSE:WAT) from Neutral to Overweight and raises the price target from $470 to $570.",
-   "fuente": null,
-   "url": "https://finnhub.io/api/news?id=64687cecdbd93be9082f0193c3f367c4e8d6b614c888c9b1add5f17ee7c3fe6e",
-   "nota_ticker": 6,
-   "semaforo": "verde"
-  },
-  {
-   "id": "1a321430ce",
-   "ticker": "BAC",
-   "lista": "SP250",
-   "rank": 26,
-   "fecha": "2026-12-14",
-   "tipo": "mejora",
-   "impacto": 5,
-   "puntos": 1,
-   "titular": "Coherent Stocks Surge 7.54% on a Bank of America Upgrade and a $325 Target",
+   "puntos": 2,
+   "titular": "Cintas (NASDAQ:CTAS) Posts In-Line Fiscal Q2 Results and Raises Full-Year Guidance",
    "resumen": null,
    "fuente": null,
-   "url": "https://finnhub.io/api/news?id=1572d529ca99a2ab542c912ea4e92076a78a6a32662000313554214c92aabd16",
-   "nota_ticker": 2,
-   "semaforo": "ambar"
+   "url": "https://finnhub.io/api/news?id=91e53585eab940855dae938acad744582effc71571ec36d917b9a92e7007151d",
+   "nota_ticker": 7,
+   "semaforo": "verde"
   },
   {
    "id": "54f09c21be",
@@ -341,6 +325,22 @@
    "semaforo": "verde"
   },
   {
+   "id": "d215f97599",
+   "ticker": "COF",
+   "lista": "SP250",
+   "rank": 4,
+   "fecha": "2026-12-22",
+   "tipo": "general",
+   "impacto": 0,
+   "puntos": 0,
+   "titular": "Why Capital One Financial (COF) Bears Were Right Before The Drop",
+   "resumen": "Capital One Financial keeps posting stronger-looking quarters, yet the shareholder experience has been very different. Investors who held Capital One Financial from the start of the year are down 30.2%, including dividends. If you had been weighing whether to buy on 1 January 2026, with bullish and bearish analysts disagreeing over digital payments upside and Discover integration risks, how much of this outcome was already hinted at in the record and how much was genuine surprise? The useful...",
+   "fuente": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=0840bbdd597d6b94efafe353338d2da3cf6048663ed63fd842681532a9b51a23",
+   "nota_ticker": 4,
+   "semaforo": "verde"
+  },
+  {
    "id": "311f0d4e5a",
    "ticker": "COF",
    "lista": "SP250",
@@ -353,22 +353,6 @@
    "resumen": "Capital One Financial (COF) agreed to acquire Cars.com (CARS) for $17 per share in cash, or a total",
    "fuente": "Yahoo",
    "url": "https://finnhub.io/api/news?id=cb001ccc194ff8b27909b04ae5571c05eb74d0ab03eee1e57ea5b88b52700b5b",
-   "nota_ticker": 4,
-   "semaforo": "verde"
-  },
-  {
-   "id": "4003287ac8",
-   "ticker": "COF",
-   "lista": "SP250",
-   "rank": 4,
-   "fecha": "2026-12-21",
-   "tipo": "general",
-   "impacto": 0,
-   "puntos": 0,
-   "titular": "Dan Loeb and 4 Other Big Funds Bought Capital One Financial. It’s 34% Below Its High. Bargain or Trap?",
-   "resumen": "Key TakeawaysDan Loeb’s Third Point and four other big funds bought or added to Capital One stock in the third quarter. The stock has fallen 12% since Sept.",
-   "fuente": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=a917c21ff6b5fcd7586ba9a020083ab2d335cce9f2ee90f4347852322d00c323",
    "nota_ticker": 4,
    "semaforo": "verde"
   },
@@ -453,6 +437,22 @@
    "semaforo": "verde"
   },
   {
+   "id": "2a40032f64",
+   "ticker": "AXP",
+   "lista": "SP250",
+   "rank": 8,
+   "fecha": "2026-12-22",
+   "tipo": "general",
+   "impacto": 0,
+   "puntos": 0,
+   "titular": "American Express Stock Is Having Its Worst Year in a Decade. History Says What Usually Follows.",
+   "resumen": "Shares of the credit card giant have usually risen the year after a sell-off this big, but getting back to even has taken longer.",
+   "fuente": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=635405d63f1ad615265f331c725f5626df20633e82e7225dc980c4c40856de54",
+   "nota_ticker": 5,
+   "semaforo": "verde"
+  },
+  {
    "id": "5582db28f6",
    "ticker": "AXP",
    "lista": "SP250",
@@ -469,19 +469,19 @@
    "semaforo": "verde"
   },
   {
-   "id": "321a013a26",
-   "ticker": "AXP",
+   "id": "3fe59bf295",
+   "ticker": "CIEN",
    "lista": "SP250",
-   "rank": 8,
-   "fecha": "2026-12-18",
+   "rank": 9,
+   "fecha": "2026-12-22",
    "tipo": "general",
    "impacto": 0,
    "puntos": 0,
-   "titular": "American Express (AXP) Unveils New Small Business Credit Card",
-   "resumen": "American Express (NYSE:AXP) expanded its global partnership with Fiserv to roll out new payment products and services. The two companies introduced a Clover-branded small business credit card aimed at merchants using Clover payment devices. The collaboration includes efforts to improve omnichannel payment acceptance and merchant capabilities across multiple international markets. The expanded Fiserv partnership and new Clover small business card are only one part of the American Express...",
+   "titular": "Zacks.com featured highlights include Methanex, Ciena and Assurant",
+   "resumen": "MEOH, CIEN and AIZ offer sales growth opportunities, supported by favorable revenue projections and strong Zacks Ranks amid market volatility.",
    "fuente": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=83c4e3e0ad70d536531bf700f1a21e4539bc3e3526aadf495507361ed8138de2",
-   "nota_ticker": 5,
+   "url": "https://finnhub.io/api/news?id=8cb63c72d1b70371d821cf621028c00e7c9a2d3c7f5c149b7d7695ac3499ac4d",
+   "nota_ticker": 6,
    "semaforo": "verde"
   }
  ]
