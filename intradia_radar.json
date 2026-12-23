@@ -1,53 +1,60 @@
 {
- "generado": "2026-12-22T17:00:08Z",
- "sesion": "2026-12-22",
- "hora_ny": "12:00",
- "minuto_sesion": 150,
+ "generado": "2026-12-23T15:30:06Z",
+ "sesion": "2026-12-23",
+ "hora_ny": "10:30",
+ "minuto_sesion": 60,
  "ventana": "cerrada",
  "operable": false,
  "tipo": "radar",
  "nota": "Registro fuera de la ventana de las 10:00. NO operable: se mide antes de usarlo.",
  "candidatas": [
   {
-   "ticker": "SIF",
+   "ticker": "CLRO",
    "veredicto": "FASE0",
-   "precio": 31.81,
-   "cambio_pct": 46.79,
-   "rvol_real": 40.34,
-   "atr14": 2.08,
+   "precio": 5.4,
+   "cambio_pct": 36.71,
+   "rvol_real": 9.57,
+   "atr14": 0.64,
    "fallas": [
-    "pullback 74% > 35%"
+    "precio 5.43 bajo VWAP x0,997 (5.61)",
+    "pullback 64% > 35%"
    ]
   },
   {
-   "ticker": "WYY",
-   "veredicto": "FASE0",
-   "precio": 10.7,
-   "cambio_pct": 22.28,
-   "rvol_real": 80.62,
-   "atr14": 0.87,
-   "fallas": [
-    "precio 10.70 bajo VWAP x0,997 (11.36)",
-    "pullback 78% > 35%"
-   ]
-  },
-  {
-   "ticker": "FLO",
+   "ticker": "ANTO",
    "veredicto": "PASA",
-   "precio": 5.43,
-   "cambio_pct": 19.19,
-   "rvol_real": 3.8,
-   "atr14": 0.36
+   "precio": 39.44,
+   "cambio_pct": 20.46,
+   "rvol_real": 4.0,
+   "atr14": 5.14
   }
  ],
  "cerca": [
   {
-   "ticker": "MP",
-   "precio": 39.48,
-   "cambio_pct": 10.19,
-   "rvol_real": 7.28,
+   "ticker": "USAR",
+   "precio": 6.3,
+   "cambio_pct": 12.91,
+   "rvol_real": 13.56,
    "fallas": [
-    "sube +10.2% < 15%"
+    "sube +12.9% < 15%"
+   ]
+  },
+  {
+   "ticker": "NUAI",
+   "precio": 5.75,
+   "cambio_pct": 12.43,
+   "rvol_real": 8.91,
+   "fallas": [
+    "sube +12.4% < 15%"
+   ]
+  },
+  {
+   "ticker": "ALM",
+   "precio": 9.27,
+   "cambio_pct": 10.96,
+   "rvol_real": 3.97,
+   "fallas": [
+    "sube +11.0% < 15%"
    ]
   }
  ]
