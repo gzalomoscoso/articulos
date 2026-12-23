@@ -1,65 +1,56 @@
 {
- "generado": "2026-12-23T15:00:06Z",
+ "generado": "2026-12-23T15:08:06Z",
  "sesion": "2026-12-23",
- "hora_ny": "10:00",
- "minuto_sesion": 30,
+ "hora_ny": "10:08",
+ "minuto_sesion": 38,
  "ventana": "abierta",
  "candidatas": [
   {
    "ticker": "USAR",
    "veredicto": "PASA",
-   "precio": 6.65,
-   "cambio_pct": 19.14,
-   "rvol_real": 15.35,
+   "precio": 6.45,
+   "cambio_pct": 15.59,
+   "rvol_real": 14.82,
    "atr14": 0.77
   },
   {
    "ticker": "CLRO",
    "veredicto": "FASE0",
-   "precio": 5.33,
-   "cambio_pct": 34.94,
-   "rvol_real": 12.13,
+   "precio": 5.39,
+   "cambio_pct": 36.46,
+   "rvol_real": 10.96,
    "atr14": 0.64,
    "fallas": [
-    "precio 5.27 bajo VWAP x0,997 (5.65)",
-    "pullback 75% > 35%"
+    "precio 5.39 bajo VWAP x0,997 (5.63)",
+    "pullback 66% > 35%"
    ]
   },
   {
    "ticker": "ANTO",
    "veredicto": "PASA",
-   "precio": 37.84,
-   "cambio_pct": 15.54,
-   "rvol_real": 3.39,
-   "atr14": 5.03
+   "precio": 38.6,
+   "cambio_pct": 17.89,
+   "rvol_real": 3.74,
+   "atr14": 5.07
   }
  ],
  "cerca": [
   {
    "ticker": "NUAI",
-   "precio": 5.79,
-   "cambio_pct": 13.31,
-   "rvol_real": 11.65,
+   "precio": 5.76,
+   "cambio_pct": 12.83,
+   "rvol_real": 10.88,
    "fallas": [
-    "sube +13.3% < 15%"
-   ]
-  },
-  {
-   "ticker": "UUUU",
-   "precio": 6.81,
-   "cambio_pct": 11.91,
-   "rvol_real": 7.89,
-   "fallas": [
-    "sube +11.9% < 15%"
+    "sube +12.8% < 15%"
    ]
   },
   {
    "ticker": "ALM",
-   "precio": 9.55,
-   "cambio_pct": 14.36,
-   "rvol_real": 3.98,
+   "precio": 9.35,
+   "cambio_pct": 11.98,
+   "rvol_real": 4.05,
    "fallas": [
-    "sube +14.4% < 15%"
+    "sube +12.0% < 15%"
    ]
   }
  ]
