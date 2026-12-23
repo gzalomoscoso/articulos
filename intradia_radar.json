@@ -1,60 +1,70 @@
 {
- "generado": "2026-12-23T15:30:06Z",
+ "generado": "2026-12-23T17:00:07Z",
  "sesion": "2026-12-23",
- "hora_ny": "10:30",
- "minuto_sesion": 60,
+ "hora_ny": "12:00",
+ "minuto_sesion": 150,
  "ventana": "cerrada",
  "operable": false,
  "tipo": "radar",
  "nota": "Registro fuera de la ventana de las 10:00. NO operable: se mide antes de usarlo.",
  "candidatas": [
   {
-   "ticker": "CLRO",
-   "veredicto": "FASE0",
-   "precio": 5.4,
-   "cambio_pct": 36.71,
-   "rvol_real": 9.57,
-   "atr14": 0.64,
-   "fallas": [
-    "precio 5.43 bajo VWAP x0,997 (5.61)",
-    "pullback 64% > 35%"
-   ]
+   "ticker": "USAR",
+   "veredicto": "PASA",
+   "precio": 6.69,
+   "cambio_pct": 19.92,
+   "rvol_real": 11.57,
+   "atr14": 0.78
   },
   {
-   "ticker": "ANTO",
-   "veredicto": "PASA",
-   "precio": 39.44,
-   "cambio_pct": 20.46,
-   "rvol_real": 4.0,
-   "atr14": 5.14
+   "ticker": "CLRO",
+   "veredicto": "FASE0",
+   "precio": 5.53,
+   "cambio_pct": 40.0,
+   "rvol_real": 7.77,
+   "atr14": 0.65,
+   "fallas": [
+    "precio 5.53 bajo VWAP x0,997 (5.70)",
+    "pullback 59% > 35%"
+   ]
   }
  ],
  "cerca": [
   {
-   "ticker": "USAR",
-   "precio": 6.3,
-   "cambio_pct": 12.91,
-   "rvol_real": 13.56,
+   "ticker": "ANTO",
+   "precio": 39.2,
+   "cambio_pct": 19.73,
+   "rvol_real": 2.92,
    "fallas": [
-    "sube +12.9% < 15%"
+    "RVOL real 2.9x < 3.0x: sin interes"
    ]
   },
   {
    "ticker": "NUAI",
-   "precio": 5.75,
-   "cambio_pct": 12.43,
-   "rvol_real": 8.91,
+   "precio": 5.67,
+   "cambio_pct": 11.06,
+   "rvol_real": 6.41,
    "fallas": [
-    "sube +12.4% < 15%"
+    "sube +11.1% < 15%"
    ]
   },
   {
    "ticker": "ALM",
-   "precio": 9.27,
-   "cambio_pct": 10.96,
-   "rvol_real": 3.97,
+   "precio": 9.55,
+   "cambio_pct": 14.43,
+   "rvol_real": 3.63,
    "fallas": [
-    "sube +11.0% < 15%"
+    "sube +14.4% < 15%"
+   ]
+  },
+  {
+   "ticker": "SA",
+   "precio": 24.02,
+   "cambio_pct": 11.62,
+   "rvol_real": 2.59,
+   "fallas": [
+    "sube +11.6% < 15%",
+    "RVOL real 2.6x < 3.0x: sin interes"
    ]
   }
  ]
