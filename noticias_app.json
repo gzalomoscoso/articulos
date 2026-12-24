@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generado": "2026-12-24T02:17:36Z",
+ "generado": "2026-12-24T11:44:44Z",
  "para_sesion": "2026-12-24",
  "nota": "Información, no regla. Titulares y resumen en inglés (Finnhub). impacto: 5 positivo, 9 negativo, 0 neutro.",
  "tarjetas": [
@@ -117,6 +117,22 @@
    "semaforo": "verde"
   },
   {
+   "id": "df8579de8c",
+   "ticker": "NUE",
+   "lista": "SWINGUP",
+   "rank": 1,
+   "fecha": "2026-12-24",
+   "tipo": "general",
+   "impacto": 0,
+   "puntos": 0,
+   "titular": "The Zacks Analyst Blog Highlights Assurant, BrightSpring, United Rentals, Nucor and Humana",
+   "resumen": "Assurant, BrightSpring, United Rentals, Nucor and Humana are included in this Analyst Blog.",
+   "fuente": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=2cc2f4bcc923cfcd223c44119bcfd43401bf286af9b15ee869f51bad06358cc8",
+   "nota_ticker": 4,
+   "semaforo": "verde"
+  },
+  {
    "id": "e393a92e15",
    "ticker": "NUE",
    "lista": "SWINGUP",
@@ -129,22 +145,6 @@
    "resumen": "Nucor Corporation makes steel and the products built from it, such as joists, deck and tubing. Its stock rose about 176% from October 1, 2021 to the close on Tuesday, December 22, before dividends. It is natural to credit the business for all of that. So how much of the rise would you guess came from Nucor simply selling more.",
    "fuente": "Yahoo",
    "url": "https://finnhub.io/api/news?id=dba86c577b9a54e6f63bc00d586a7cb7cc39431e2f318c621c1422cf8a02a640",
-   "nota_ticker": 4,
-   "semaforo": "verde"
-  },
-  {
-   "id": "899a4da1e5",
-   "ticker": "NUE",
-   "lista": "SWINGUP",
-   "rank": 1,
-   "fecha": "2026-12-23",
-   "tipo": "general",
-   "impacto": 0,
-   "puntos": 0,
-   "titular": "Nucor (NUE) Is In Focus Again, What Is The Market Watching?",
-   "resumen": "Nucor (NUE) shares recently moved higher after the company projected fourth quarter earnings of $6.70 to $6.80 per diluted share, helped by stronger pricing in its key steel mills segment. Nucor’s guidance landed on a stock that already has strong momentum, with a 7 day share price return of 11.84% and a year to date share price gain of 59.05% at a last close of $269.43, while the 1 year total shareholder return of 66.52% and 5 year total shareholder return of 153.18% highlight how recent...",
-   "fuente": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=eb1a7e4f09f38a9ca183cdfd47af71b121cc5f53dcdffe543ee932185bfde849",
    "nota_ticker": 4,
    "semaforo": "verde"
   },
@@ -213,6 +213,22 @@
    "semaforo": "verde"
   },
   {
+   "id": "a009de02f7",
+   "ticker": "COF",
+   "lista": "SP250",
+   "rank": 4,
+   "fecha": "2026-12-24",
+   "tipo": "general",
+   "impacto": 0,
+   "puntos": 0,
+   "titular": "Jim Cramer Says He May Have to Buy Capital One After Its Discover Deal Adds 24 Million Cardholders",
+   "resumen": "Jim Cramer admits he hasn't bought Capital One yet, but the stock's steep slide and a thin dividend raise a harder question for retirees. Can a payout this small justify waiting on the Discover story?",
+   "fuente": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=c299d713dc6c8ceb5122654dac9a16851a0c4c9dd09919aa78836eb4dfde8339",
+   "nota_ticker": 4,
+   "semaforo": "verde"
+  },
+  {
    "id": "bdb72f5016",
    "ticker": "COF",
    "lista": "SP250",
@@ -225,22 +241,6 @@
    "resumen": "Capital One agreed to acquire Cars.com for $17 per share, about $993 million, aiming to expand its digital auto lending strategy and reach borrowers earlier in the vehicle-buying process.",
    "fuente": "Yahoo",
    "url": "https://finnhub.io/api/news?id=6c302057c8a3a6fea0fc82ac0ca0d125b0b62a2e137075c21ce9f874011607c6",
-   "nota_ticker": 4,
-   "semaforo": "verde"
-  },
-  {
-   "id": "22ac65507e",
-   "ticker": "COF",
-   "lista": "SP250",
-   "rank": 4,
-   "fecha": "2026-12-23",
-   "tipo": "general",
-   "impacto": 0,
-   "puntos": 0,
-   "titular": "Carvana Is the Real Loser in Capital One’s $993 Million Cars.com Deal",
-   "resumen": "Key TakeawaysCapital One (COF:NYSE) agreed to buy Cars. com for $17 a share in cash, about $993 million, and Cars.",
-   "fuente": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=f8aab0539130d07f7b7483f19c77cd2c8a79e501b12b28d7e607888bd75c7246",
    "nota_ticker": 4,
    "semaforo": "verde"
   },
@@ -277,6 +277,22 @@
    "semaforo": "verde"
   },
   {
+   "id": "51764235e4",
+   "ticker": "COP",
+   "lista": "SWINGUP",
+   "rank": 6,
+   "fecha": "2026-12-24",
+   "tipo": "general",
+   "impacto": 0,
+   "puntos": 0,
+   "titular": "Are Middle East Supply Risks Altering The Investment Case For ConocoPhillips Stock?",
+   "resumen": "ConocoPhillips recently benefited from firmer crude prices after attacks on Middle Eastern oil infrastructure tightened supply expectations and supported upstream producers. The business gains direct leverage to stronger oil pricing without the added complexity of refining operations, keeping its earnings tied closely to upstream fundamentals. We will examine how ConocoPhillips' long term investment narrative is affected by higher crude prices linked to Middle East supply risks. Scan for...",
+   "fuente": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=254b6beef811d6ddd122b38be9718857dbd4f499ebf221cd83567d35cf64edd1",
+   "nota_ticker": 5,
+   "semaforo": "verde"
+  },
+  {
    "id": "de291c0733",
    "ticker": "COP",
    "lista": "SWINGUP",
@@ -289,22 +305,6 @@
    "resumen": "CVE has outpaced COP in share gains, but its production growth, refining strength and valuation reveal a more compelling investment story.",
    "fuente": "Yahoo",
    "url": "https://finnhub.io/api/news?id=ec17ca3145841e1a1a3c4f9f73c6f183e8c05a639e7e4883d290183722074ff9",
-   "nota_ticker": 5,
-   "semaforo": "verde"
-  },
-  {
-   "id": "0900ce15aa",
-   "ticker": "COP",
-   "lista": "SWINGUP",
-   "rank": 6,
-   "fecha": "2026-12-17",
-   "tipo": "general",
-   "impacto": 0,
-   "puntos": 0,
-   "titular": "ConocoPhillips (COP) Rises But Trails Market: What Investors Should Know",
-   "resumen": "ConocoPhillips (COP) concluded the recent trading session at $126.97, signifying a +2.78% move from its prior day's close.",
-   "fuente": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=cd45987ee57cc96b4eaa8efd79645a22b16fc1f9db061525551c61d95bd6f2c4",
    "nota_ticker": 5,
    "semaforo": "verde"
   },
@@ -469,18 +469,18 @@
    "semaforo": "verde"
   },
   {
-   "id": "eb53db4aca",
+   "id": "1527cd3383",
    "ticker": "GS",
    "lista": "PISO_2F",
    "rank": 12,
-   "fecha": "2026-12-23",
+   "fecha": "2026-12-24",
    "tipo": "general",
    "impacto": 0,
    "puntos": 0,
-   "titular": "Goldman Sachs Flags a Hidden Opportunity in Steel Stocks",
-   "resumen": "Wall Street may be overlooking an indirect AI beneficiary.",
+   "titular": "Goldman Sachs to Take Controlling Stake in Korean Navigation Service",
+   "resumen": "Goldman Sachs (GS) has agreed to acquire a controlling stake in South Korea's online navigation-serv",
    "fuente": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=973bb0138c1486040cd8c2d69df3b514175a6d3e81f23e136a218f7c145b8383",
+   "url": "https://finnhub.io/api/news?id=1de10da72383dfc0cbe138cb13905db2ade11ff1038131f403e2104b84e9a804",
    "nota_ticker": 5,
    "semaforo": "verde"
   }
