@@ -1,57 +1,29 @@
 {
- "generado": "2026-12-23T15:08:06Z",
- "sesion": "2026-12-23",
- "hora_ny": "10:08",
- "minuto_sesion": 38,
+ "generado": "2026-12-24T14:55:04Z",
+ "sesion": "2026-12-24",
+ "hora_ny": "09:54",
+ "minuto_sesion": 24,
  "ventana": "abierta",
  "candidatas": [
   {
-   "ticker": "USAR",
-   "veredicto": "PASA",
-   "precio": 6.45,
-   "cambio_pct": 15.59,
-   "rvol_real": 14.82,
-   "atr14": 0.77
-  },
-  {
-   "ticker": "CLRO",
+   "ticker": "XIFR",
    "veredicto": "FASE0",
-   "precio": 5.39,
-   "cambio_pct": 36.46,
-   "rvol_real": 10.96,
-   "atr14": 0.64,
+   "precio": 10.79,
+   "cambio_pct": 95.74,
+   "rvol_real": 68.86,
+   "atr14": 0.62,
    "fallas": [
-    "precio 5.39 bajo VWAP x0,997 (5.63)",
-    "pullback 66% > 35%"
+    "pullback 68% > 35%"
    ]
   },
   {
-   "ticker": "ANTO",
+   "ticker": "AGLT",
    "veredicto": "PASA",
-   "precio": 38.6,
-   "cambio_pct": 17.89,
-   "rvol_real": 3.74,
-   "atr14": 5.07
+   "precio": 17.37,
+   "cambio_pct": 19.46,
+   "rvol_real": 5.98,
+   "atr14": 1.62
   }
  ],
- "cerca": [
-  {
-   "ticker": "NUAI",
-   "precio": 5.76,
-   "cambio_pct": 12.83,
-   "rvol_real": 10.88,
-   "fallas": [
-    "sube +12.8% < 15%"
-   ]
-  },
-  {
-   "ticker": "ALM",
-   "precio": 9.35,
-   "cambio_pct": 11.98,
-   "rvol_real": 4.05,
-   "fallas": [
-    "sube +12.0% < 15%"
-   ]
-  }
- ]
+ "cerca": []
 }
