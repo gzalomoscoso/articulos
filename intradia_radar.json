@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-24T15:38:30Z",
+ "generado": "2026-12-24T17:12:38Z",
  "sesion": "2026-12-24",
- "hora_ny": "10:38",
- "minuto_sesion": 68,
+ "hora_ny": "12:12",
+ "minuto_sesion": 162,
  "ventana": "cerrada",
  "operable": false,
  "tipo": "radar",
@@ -11,32 +11,31 @@
   {
    "ticker": "XIFR",
    "veredicto": "FASE0",
-   "precio": 10.8,
-   "cambio_pct": 96.01,
-   "rvol_real": 41.77,
+   "precio": 10.82,
+   "cambio_pct": 96.37,
+   "rvol_real": 28.65,
    "atr14": 0.62,
    "fallas": [
-    "pullback 50% > 35%"
+    "pullback 36% > 35%"
    ]
   },
   {
    "ticker": "AGLT",
    "veredicto": "PASA",
-   "precio": 17.45,
-   "cambio_pct": 20.01,
-   "rvol_real": 6.8,
+   "precio": 17.9,
+   "cambio_pct": 23.11,
+   "rvol_real": 5.96,
    "atr14": 1.67
   }
  ],
  "cerca": [
   {
-   "ticker": "XE",
-   "precio": 11.14,
-   "cambio_pct": 11.34,
-   "rvol_real": 2.36,
+   "ticker": "CYPH",
+   "precio": 13.59,
+   "cambio_pct": 12.5,
+   "rvol_real": 3.19,
    "fallas": [
-    "sube +11.3% < 15%",
-    "RVOL real 2.4x < 3.0x: sin interes"
+    "sube +12.5% < 15%"
    ]
   }
  ]
