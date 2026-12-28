@@ -1,62 +1,12 @@
 {
- "generado": "2026-12-25T17:13:21Z",
- "sesion": "2026-12-25",
- "hora_ny": "12:13",
- "minuto_sesion": 163,
+ "generado": "2026-12-28T15:43:29Z",
+ "sesion": "2026-12-28",
+ "hora_ny": "10:43",
+ "minuto_sesion": 73,
  "ventana": "cerrada",
  "operable": false,
  "tipo": "radar",
  "nota": "Registro fuera de la ventana de las 10:00. NO operable: se mide antes de usarlo.",
- "candidatas": [
-  {
-   "ticker": "XIFR",
-   "veredicto": "FASE0",
-   "precio": 10.78,
-   "cambio_pct": 95.64,
-   "rvol_real": 27.84,
-   "atr14": 0.62,
-   "fallas": [
-    "pullback 41% > 35%"
-   ]
-  },
-  {
-   "ticker": "AGLT",
-   "veredicto": "PASA",
-   "precio": 17.86,
-   "cambio_pct": 22.83,
-   "rvol_real": 7.34,
-   "atr14": 1.67
-  }
- ],
- "cerca": [
-  {
-   "ticker": "ONDS",
-   "precio": 5.17,
-   "cambio_pct": 10.0,
-   "rvol_real": 2.22,
-   "fallas": [
-    "sube +10.0% < 15%",
-    "RVOL real 2.2x < 3.0x: sin interes"
-   ]
-  },
-  {
-   "ticker": "CYPH",
-   "precio": 13.59,
-   "cambio_pct": 12.5,
-   "rvol_real": 3.93,
-   "fallas": [
-    "sube +12.5% < 15%"
-   ]
-  },
-  {
-   "ticker": "RPD",
-   "precio": 21.83,
-   "cambio_pct": 13.76,
-   "rvol_real": 2.59,
-   "fallas": [
-    "sube +13.8% < 15%",
-    "RVOL real 2.6x < 3.0x: sin interes"
-   ]
-  }
- ]
+ "candidatas": [],
+ "cerca": []
 }
