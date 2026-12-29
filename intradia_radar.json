@@ -1,12 +1,34 @@
 {
- "generado": "2026-12-28T17:07:33Z",
- "sesion": "2026-12-28",
- "hora_ny": "12:07",
- "minuto_sesion": 157,
+ "generado": "2026-12-29T15:41:25Z",
+ "sesion": "2026-12-29",
+ "hora_ny": "10:41",
+ "minuto_sesion": 71,
  "ventana": "cerrada",
  "operable": false,
  "tipo": "radar",
  "nota": "Registro fuera de la ventana de las 10:00. NO operable: se mide antes de usarlo.",
- "candidatas": [],
- "cerca": []
+ "candidatas": [
+  {
+   "ticker": "SGLY",
+   "veredicto": "FASE0",
+   "precio": 6.92,
+   "cambio_pct": 35.95,
+   "rvol_real": 63.62,
+   "atr14": 0.98,
+   "fallas": [
+    "pullback 55% > 35%"
+   ]
+  }
+ ],
+ "cerca": [
+  {
+   "ticker": "IONQ",
+   "precio": 33.45,
+   "cambio_pct": 13.1,
+   "rvol_real": 5.34,
+   "fallas": [
+    "sube +13.1% < 15%"
+   ]
+  }
+ ]
 }
