@@ -1,39 +1,45 @@
 {
- "generado": "2026-12-29T15:00:22Z",
+ "generado": "2026-12-29T15:08:59Z",
  "sesion": "2026-12-29",
- "hora_ny": "10:00",
- "minuto_sesion": 30,
+ "hora_ny": "10:08",
+ "minuto_sesion": 38,
  "ventana": "abierta",
  "candidatas": [
   {
-   "ticker": "IONQ",
-   "veredicto": "PASA",
-   "precio": 34.11,
-   "cambio_pct": 15.35,
-   "rvol_real": 6.42,
-   "atr14": 2.87
-  },
-  {
    "ticker": "SGLY",
-   "veredicto": "FASE0",
-   "precio": 6.51,
-   "cambio_pct": 27.9,
-   "rvol_real": 64.65,
-   "atr14": 0.92,
-   "fallas": [
-    "precio 6.58 bajo VWAP x0,997 (6.61)",
-    "pullback 57% > 35%"
-   ]
+   "veredicto": "PASA",
+   "precio": 7.64,
+   "cambio_pct": 50.2,
+   "rvol_real": 71.59,
+   "atr14": 0.97
   }
  ],
  "cerca": [
   {
    "ticker": "USAR",
    "precio": 7.76,
-   "cambio_pct": 12.54,
-   "rvol_real": 11.62,
+   "cambio_pct": 12.55,
+   "rvol_real": 11.18,
    "fallas": [
-    "sube +12.5% < 15%"
+    "sube +12.6% < 15%"
+   ]
+  },
+  {
+   "ticker": "IONQ",
+   "precio": 33.87,
+   "cambio_pct": 14.52,
+   "rvol_real": 6.39,
+   "fallas": [
+    "sube +14.5% < 15%"
+   ]
+  },
+  {
+   "ticker": "RGTI",
+   "precio": 11.26,
+   "cambio_pct": 10.02,
+   "rvol_real": 3.37,
+   "fallas": [
+    "sube +10.0% < 15%"
    ]
   }
  ]
