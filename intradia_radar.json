@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-29T15:41:25Z",
+ "generado": "2026-12-29T17:00:46Z",
  "sesion": "2026-12-29",
- "hora_ny": "10:41",
- "minuto_sesion": 71,
+ "hora_ny": "12:00",
+ "minuto_sesion": 150,
  "ventana": "cerrada",
  "operable": false,
  "tipo": "radar",
@@ -11,23 +11,31 @@
   {
    "ticker": "SGLY",
    "veredicto": "FASE0",
-   "precio": 6.92,
-   "cambio_pct": 35.95,
-   "rvol_real": 63.62,
+   "precio": 6.93,
+   "cambio_pct": 36.19,
+   "rvol_real": 41.57,
    "atr14": 0.98,
    "fallas": [
-    "pullback 55% > 35%"
+    "pullback 56% > 35%"
    ]
+  },
+  {
+   "ticker": "CYPH",
+   "veredicto": "PASA",
+   "precio": 16.05,
+   "cambio_pct": 16.94,
+   "rvol_real": 3.15,
+   "atr14": 2.27
   }
  ],
  "cerca": [
   {
    "ticker": "IONQ",
-   "precio": 33.45,
-   "cambio_pct": 13.1,
-   "rvol_real": 5.34,
+   "precio": 32.81,
+   "cambio_pct": 10.96,
+   "rvol_real": 4.28,
    "fallas": [
-    "sube +13.1% < 15%"
+    "sube +11.0% < 15%"
    ]
   }
  ]
