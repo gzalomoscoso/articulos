@@ -1,77 +1,87 @@
 {
- "generado": "2026-12-30T15:30:08Z",
+ "generado": "2026-12-30T17:00:08Z",
  "sesion": "2026-12-30",
- "hora_ny": "10:30",
- "minuto_sesion": 60,
+ "hora_ny": "12:00",
+ "minuto_sesion": 150,
  "ventana": "cerrada",
  "operable": false,
  "tipo": "radar",
  "nota": "Registro fuera de la ventana de las 10:00. NO operable: se mide antes de usarlo.",
  "candidatas": [
   {
-   "ticker": "SGLY",
+   "ticker": "JLHL",
    "veredicto": "PASA",
-   "precio": 9.15,
-   "cambio_pct": 47.34,
-   "rvol_real": 40.39,
-   "atr14": 1.14
+   "precio": 16.0,
+   "cambio_pct": 48.15,
+   "rvol_real": 26.33,
+   "atr14": 1.98
   },
   {
-   "ticker": "JLHL",
+   "ticker": "SGLY",
    "veredicto": "FASE0",
-   "precio": 14.77,
-   "cambio_pct": 36.81,
-   "rvol_real": 34.91,
-   "atr14": 1.98,
+   "precio": 7.67,
+   "cambio_pct": 23.58,
+   "rvol_real": 26.71,
+   "atr14": 1.14,
    "fallas": [
-    "precio 14.77 bajo VWAP x0,997 (15.92)",
-    "pullback 51% > 35%"
+    "precio 7.48 bajo VWAP x0,997 (8.66)",
+    "pullback 88% > 35%"
    ]
   },
   {
    "ticker": "CYPH",
    "veredicto": "PASA",
-   "precio": 19.53,
-   "cambio_pct": 21.75,
-   "rvol_real": 5.7,
-   "atr14": 2.43
+   "precio": 20.2,
+   "cambio_pct": 25.86,
+   "rvol_real": 4.43,
+   "atr14": 2.44
   },
   {
    "ticker": "ARQQ",
    "veredicto": "PASA",
-   "precio": 23.03,
-   "cambio_pct": 19.45,
-   "rvol_real": 5.26,
+   "precio": 22.46,
+   "cambio_pct": 16.49,
+   "rvol_real": 4.13,
    "atr14": 2.82
   }
  ],
  "cerca": [
   {
    "ticker": "BB",
-   "precio": 14.46,
-   "cambio_pct": 11.66,
-   "rvol_real": 5.41,
+   "precio": 14.4,
+   "cambio_pct": 11.2,
+   "rvol_real": 4.5,
    "fallas": [
-    "sube +11.7% < 15%"
+    "sube +11.2% < 15%"
+   ]
+  },
+  {
+   "ticker": "S",
+   "precio": 40.95,
+   "cambio_pct": 11.95,
+   "rvol_real": 3.26,
+   "fallas": [
+    "sube +11.9% < 15%"
    ]
   },
   {
    "ticker": "RBRK",
-   "precio": 164.85,
-   "cambio_pct": 10.33,
-   "rvol_real": 3.34,
+   "precio": 165.29,
+   "cambio_pct": 10.62,
+   "rvol_real": 2.95,
    "fallas": [
-    "sube +10.3% < 15%"
+    "sube +10.6% < 15%",
+    "RVOL real 3.0x < 3.0x: sin interes"
    ]
   },
   {
    "ticker": "AVPT",
-   "precio": 21.39,
-   "cambio_pct": 10.14,
-   "rvol_real": 2.08,
+   "precio": 21.92,
+   "cambio_pct": 12.87,
+   "rvol_real": 2.19,
    "fallas": [
-    "sube +10.1% < 15%",
-    "RVOL real 2.1x < 3.0x: sin interes"
+    "sube +12.9% < 15%",
+    "RVOL real 2.2x < 3.0x: sin interes"
    ]
   }
  ]
