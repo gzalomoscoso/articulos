@@ -1,41 +1,37 @@
 {
- "generado": "2026-12-30T15:00:07Z",
+ "generado": "2026-12-30T15:08:07Z",
  "sesion": "2026-12-30",
- "hora_ny": "10:00",
- "minuto_sesion": 30,
+ "hora_ny": "10:08",
+ "minuto_sesion": 38,
  "ventana": "abierta",
  "candidatas": [
   {
    "ticker": "SGLY",
-   "veredicto": "FASE0",
-   "precio": 8.6,
-   "cambio_pct": 38.49,
-   "rvol_real": 51.04,
-   "atr14": 1.13,
-   "fallas": [
-    "precio 8.57 bajo VWAP x0,997 (8.76)",
-    "pullback 60% > 35%"
-   ]
+   "veredicto": "PASA",
+   "precio": 9.24,
+   "cambio_pct": 48.87,
+   "rvol_real": 49.15,
+   "atr14": 1.14
   },
   {
    "ticker": "JLHL",
    "veredicto": "FASE0",
-   "precio": 12.56,
-   "cambio_pct": 16.3,
-   "rvol_real": 45.86,
+   "precio": 14.34,
+   "cambio_pct": 32.78,
+   "rvol_real": 41.92,
    "atr14": 1.98,
    "fallas": [
-    "precio 12.56 bajo VWAP x0,997 (16.35)",
-    "pullback 95% > 35%"
+    "precio 14.34 bajo VWAP x0,997 (16.14)",
+    "pullback 57% > 35%"
    ]
   },
   {
    "ticker": "CYPH",
    "veredicto": "PASA",
-   "precio": 19.58,
-   "cambio_pct": 22.16,
-   "rvol_real": 5.47,
-   "atr14": 2.38
+   "precio": 20.09,
+   "cambio_pct": 25.19,
+   "rvol_real": 5.9,
+   "atr14": 2.41
   }
  ],
  "cerca": []
